@@ -56,3 +56,8 @@ adb install -r artifacts/spark-quest-debug.apk
 
 ## License
 Educational / personal use. Brand *names* are used as text for learning; no official logos or trademarks are reproduced as images.
+
+## Screenshots
+See [`screenshots/`](screenshots/) for 30 UI previews (welcome, home, level map, math, logos, capitals, match, jigsaw, tic-tac-toe, travel, and more).
+
+> **Note:** The build box had `/dev/kvm` but only ~2.8 GiB free RAM and no emulator system image installed, so these are high-fidelity Compose-style phone mockups of the real screens rather than live emulator captures.
