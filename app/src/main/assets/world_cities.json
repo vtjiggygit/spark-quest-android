@@ -1,0 +1,602 @@
+[
+  {
+    "id": "world_001",
+    "name": "Tokyo",
+    "country": "Japan",
+    "fact": "The largest metro area in the world and home to over 37 million people."
+  },
+  {
+    "id": "world_002",
+    "name": "Delhi",
+    "country": "India",
+    "fact": "One of the oldest cities in the world, with history spanning thousands of years."
+  },
+  {
+    "id": "world_003",
+    "name": "Shanghai",
+    "country": "China",
+    "fact": "China's biggest city and a global financial center on the Huangpu River."
+  },
+  {
+    "id": "world_004",
+    "name": "S\u00e3o Paulo",
+    "country": "Brazil",
+    "fact": "The largest city in the Southern Hemisphere."
+  },
+  {
+    "id": "world_005",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "fact": "Built on the ruins of the Aztec capital Tenochtitlan."
+  },
+  {
+    "id": "world_006",
+    "name": "Cairo",
+    "country": "Egypt",
+    "fact": "Near the ancient Pyramids of Giza, one of the Seven Wonders."
+  },
+  {
+    "id": "world_007",
+    "name": "Mumbai",
+    "country": "India",
+    "fact": "Home of Bollywood and India's financial capital."
+  },
+  {
+    "id": "world_008",
+    "name": "Beijing",
+    "country": "China",
+    "fact": "Capital of China and home to the Forbidden City."
+  },
+  {
+    "id": "world_009",
+    "name": "Dhaka",
+    "country": "Bangladesh",
+    "fact": "One of the most densely populated cities on Earth."
+  },
+  {
+    "id": "world_010",
+    "name": "Osaka",
+    "country": "Japan",
+    "fact": "Famous for street food, especially takoyaki and okonomiyaki."
+  },
+  {
+    "id": "world_011",
+    "name": "New York",
+    "country": "USA",
+    "fact": "Nicknamed the Big Apple and home to the Statue of Liberty."
+  },
+  {
+    "id": "world_012",
+    "name": "Karachi",
+    "country": "Pakistan",
+    "fact": "Pakistan's largest city and main seaport."
+  },
+  {
+    "id": "world_013",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "fact": "Known for tango dancing and colorful La Boca neighborhood."
+  },
+  {
+    "id": "world_014",
+    "name": "Chongqing",
+    "country": "China",
+    "fact": "A huge inland megacity at the confluence of two rivers."
+  },
+  {
+    "id": "world_015",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "fact": "The only major city that sits on two continents: Europe and Asia."
+  },
+  {
+    "id": "world_016",
+    "name": "Kolkata",
+    "country": "India",
+    "fact": "Known as the City of Joy and famous for its literature and arts."
+  },
+  {
+    "id": "world_017",
+    "name": "Manila",
+    "country": "Philippines",
+    "fact": "Capital region of the Philippines with a historic walled city, Intramuros."
+  },
+  {
+    "id": "world_018",
+    "name": "Lagos",
+    "country": "Nigeria",
+    "fact": "Africa's largest city and a major economic hub."
+  },
+  {
+    "id": "world_019",
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "fact": "Famous for Carnival, Christ the Redeemer, and Copacabana Beach."
+  },
+  {
+    "id": "world_020",
+    "name": "Tianjin",
+    "country": "China",
+    "fact": "A major port city near Beijing."
+  },
+  {
+    "id": "world_021",
+    "name": "Kinshasa",
+    "country": "DR Congo",
+    "fact": "Capital of the Democratic Republic of the Congo on the Congo River."
+  },
+  {
+    "id": "world_022",
+    "name": "Guangzhou",
+    "country": "China",
+    "fact": "A historic trading port on the Pearl River."
+  },
+  {
+    "id": "world_023",
+    "name": "Los Angeles",
+    "country": "USA",
+    "fact": "Entertainment capital known for Hollywood."
+  },
+  {
+    "id": "world_024",
+    "name": "Moscow",
+    "country": "Russia",
+    "fact": "Home to the colorful onion domes of Saint Basil's Cathedral."
+  },
+  {
+    "id": "world_025",
+    "name": "Shenzhen",
+    "country": "China",
+    "fact": "Grew from a fishing village into a tech megacity in decades."
+  },
+  {
+    "id": "world_026",
+    "name": "Lahore",
+    "country": "Pakistan",
+    "fact": "Known as the City of Gardens with beautiful Mughal architecture."
+  },
+  {
+    "id": "world_027",
+    "name": "Bangalore",
+    "country": "India",
+    "fact": "India's Silicon Valley and tech hub."
+  },
+  {
+    "id": "world_028",
+    "name": "Paris",
+    "country": "France",
+    "fact": "The City of Light, home to the Eiffel Tower and Louvre."
+  },
+  {
+    "id": "world_029",
+    "name": "Bogot\u00e1",
+    "country": "Colombia",
+    "fact": "High-altitude capital in the Andes mountains."
+  },
+  {
+    "id": "world_030",
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "fact": "Capital of Indonesia on the island of Java."
+  },
+  {
+    "id": "world_031",
+    "name": "Chennai",
+    "country": "India",
+    "fact": "A major South Indian port known for temples and classical music."
+  },
+  {
+    "id": "world_032",
+    "name": "Lima",
+    "country": "Peru",
+    "fact": "Capital of Peru near the Pacific coast."
+  },
+  {
+    "id": "world_033",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "fact": "Famous for ornate temples and floating markets."
+  },
+  {
+    "id": "world_034",
+    "name": "Seoul",
+    "country": "South Korea",
+    "fact": "A high-tech capital with ancient palaces and K-pop culture."
+  },
+  {
+    "id": "world_035",
+    "name": "Nagoya",
+    "country": "Japan",
+    "fact": "An industrial hub and home to Toyota's origins."
+  },
+  {
+    "id": "world_036",
+    "name": "Hyderabad",
+    "country": "India",
+    "fact": "Known as the City of Pearls and a growing tech center."
+  },
+  {
+    "id": "world_037",
+    "name": "London",
+    "country": "UK",
+    "fact": "Home to Big Ben, the Thames, and centuries of royal history."
+  },
+  {
+    "id": "world_038",
+    "name": "Tehran",
+    "country": "Iran",
+    "fact": "Capital of Iran at the foot of the Alborz mountains."
+  },
+  {
+    "id": "world_039",
+    "name": "Chicago",
+    "country": "USA",
+    "fact": "Nicknamed the Windy City with iconic skyscrapers."
+  },
+  {
+    "id": "world_040",
+    "name": "Chengdu",
+    "country": "China",
+    "fact": "Famous for giant pandas and spicy Sichuan cuisine."
+  },
+  {
+    "id": "world_041",
+    "name": "Nanjing",
+    "country": "China",
+    "fact": "A historic capital with beautiful city walls."
+  },
+  {
+    "id": "world_042",
+    "name": "Wuhan",
+    "country": "China",
+    "fact": "Where the Yangtze and Han rivers meet."
+  },
+  {
+    "id": "world_043",
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "fact": "Vietnam's largest city, once called Saigon."
+  },
+  {
+    "id": "world_044",
+    "name": "Luanda",
+    "country": "Angola",
+    "fact": "Capital of Angola on the Atlantic coast."
+  },
+  {
+    "id": "world_045",
+    "name": "Ahmedabad",
+    "country": "India",
+    "fact": "Known for Gandhi's ashram and vibrant textiles."
+  },
+  {
+    "id": "world_046",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "fact": "Famous for the Petronas Twin Towers."
+  },
+  {
+    "id": "world_047",
+    "name": "Xi'an",
+    "country": "China",
+    "fact": "Start of the Silk Road and home of the Terracotta Army."
+  },
+  {
+    "id": "world_048",
+    "name": "Hong Kong",
+    "country": "China",
+    "fact": "A dense harbor city known for its skyline and dim sum."
+  },
+  {
+    "id": "world_049",
+    "name": "Dongguan",
+    "country": "China",
+    "fact": "A major manufacturing city in southern China."
+  },
+  {
+    "id": "world_050",
+    "name": "Hangzhou",
+    "country": "China",
+    "fact": "Famous for West Lake and tea culture."
+  },
+  {
+    "id": "world_051",
+    "name": "Foshan",
+    "country": "China",
+    "fact": "Known for martial arts history and ceramics."
+  },
+  {
+    "id": "world_052",
+    "name": "Shenyang",
+    "country": "China",
+    "fact": "An industrial center in northeastern China."
+  },
+  {
+    "id": "world_053",
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "fact": "Capital of Saudi Arabia in the desert."
+  },
+  {
+    "id": "world_054",
+    "name": "Baghdad",
+    "country": "Iraq",
+    "fact": "An ancient city on the Tigris River."
+  },
+  {
+    "id": "world_055",
+    "name": "Santiago",
+    "country": "Chile",
+    "fact": "Capital of Chile nestled between mountains and ocean."
+  },
+  {
+    "id": "world_056",
+    "name": "Surat",
+    "country": "India",
+    "fact": "A diamond and textile trading hub."
+  },
+  {
+    "id": "world_057",
+    "name": "Madrid",
+    "country": "Spain",
+    "fact": "Capital of Spain famous for art museums like the Prado."
+  },
+  {
+    "id": "world_058",
+    "name": "Suzhou",
+    "country": "China",
+    "fact": "Called the Venice of the East for its canals and gardens."
+  },
+  {
+    "id": "world_059",
+    "name": "Pune",
+    "country": "India",
+    "fact": "An education and tech hub in western India."
+  },
+  {
+    "id": "world_060",
+    "name": "Harbin",
+    "country": "China",
+    "fact": "Famous for its spectacular ice festival in winter."
+  },
+  {
+    "id": "world_061",
+    "name": "Houston",
+    "country": "USA",
+    "fact": "Space City \u2014 home of NASA's Johnson Space Center."
+  },
+  {
+    "id": "world_062",
+    "name": "Dallas",
+    "country": "USA",
+    "fact": "A major business center in Texas."
+  },
+  {
+    "id": "world_063",
+    "name": "Toronto",
+    "country": "Canada",
+    "fact": "Canada's largest city and a very multicultural hub."
+  },
+  {
+    "id": "world_064",
+    "name": "Miami",
+    "country": "USA",
+    "fact": "A sunny coastal city known for beaches and Cuban culture."
+  },
+  {
+    "id": "world_065",
+    "name": "Singapore",
+    "country": "Singapore",
+    "fact": "A city-state famous for gardens, cleanliness, and innovation."
+  },
+  {
+    "id": "world_066",
+    "name": "Philadelphia",
+    "country": "USA",
+    "fact": "Where the Declaration of Independence was signed."
+  },
+  {
+    "id": "world_067",
+    "name": "Atlanta",
+    "country": "USA",
+    "fact": "A major southern hub and birthplace of Martin Luther King Jr."
+  },
+  {
+    "id": "world_068",
+    "name": "Fukuoka",
+    "country": "Japan",
+    "fact": "A friendly port city on Japan's Kyushu island."
+  },
+  {
+    "id": "world_069",
+    "name": "Khartoum",
+    "country": "Sudan",
+    "fact": "Located where the Blue Nile and White Nile meet."
+  },
+  {
+    "id": "world_070",
+    "name": "Barcelona",
+    "country": "Spain",
+    "fact": "Famous for Gaud\u00ed architecture and Mediterranean beaches."
+  },
+  {
+    "id": "world_071",
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "fact": "South Africa's largest city and an economic powerhouse."
+  },
+  {
+    "id": "world_072",
+    "name": "Qingdao",
+    "country": "China",
+    "fact": "A coastal city known for beaches and beer."
+  },
+  {
+    "id": "world_073",
+    "name": "Dalian",
+    "country": "China",
+    "fact": "A beautiful port city in northeastern China."
+  },
+  {
+    "id": "world_074",
+    "name": "Washington",
+    "country": "USA",
+    "fact": "Capital of the United States with many monuments."
+  },
+  {
+    "id": "world_075",
+    "name": "Yangon",
+    "country": "Myanmar",
+    "fact": "Former capital known for the golden Shwedagon Pagoda."
+  },
+  {
+    "id": "world_076",
+    "name": "Alexandria",
+    "country": "Egypt",
+    "fact": "Founded by Alexander the Great on the Mediterranean."
+  },
+  {
+    "id": "world_077",
+    "name": "Jinan",
+    "country": "China",
+    "fact": "Known as the City of Springs."
+  },
+  {
+    "id": "world_078",
+    "name": "Guadalajara",
+    "country": "Mexico",
+    "fact": "A cultural capital famous for mariachi music."
+  },
+  {
+    "id": "world_079",
+    "name": "Melbourne",
+    "country": "Australia",
+    "fact": "Often ranked among the world's most livable cities."
+  },
+  {
+    "id": "world_080",
+    "name": "Berlin",
+    "country": "Germany",
+    "fact": "Capital of Germany with a rich and complex history."
+  },
+  {
+    "id": "world_081",
+    "name": "Sydney",
+    "country": "Australia",
+    "fact": "Famous for its Opera House and Harbour Bridge."
+  },
+  {
+    "id": "world_082",
+    "name": "Monterrey",
+    "country": "Mexico",
+    "fact": "An industrial hub in northern Mexico."
+  },
+  {
+    "id": "world_083",
+    "name": "Nairobi",
+    "country": "Kenya",
+    "fact": "Capital of Kenya near national parks with wild animals."
+  },
+  {
+    "id": "world_084",
+    "name": "Cape Town",
+    "country": "South Africa",
+    "fact": "Beneath Table Mountain with stunning ocean views."
+  },
+  {
+    "id": "world_085",
+    "name": "Ankara",
+    "country": "Turkey",
+    "fact": "The capital of Turkey (not Istanbul!)."
+  },
+  {
+    "id": "world_086",
+    "name": "Bel\u00e9m",
+    "country": "Brazil",
+    "fact": "Gateway to the Amazon River."
+  },
+  {
+    "id": "world_087",
+    "name": "Rome",
+    "country": "Italy",
+    "fact": "The Eternal City with the Colosseum and ancient ruins."
+  },
+  {
+    "id": "world_088",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "fact": "Capital of Vietnam with a historic old quarter."
+  },
+  {
+    "id": "world_089",
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "fact": "Capital of Ethiopia and HQ of the African Union."
+  },
+  {
+    "id": "world_090",
+    "name": "Medell\u00edn",
+    "country": "Colombia",
+    "fact": "Once industrial, now known for innovation and cable cars."
+  },
+  {
+    "id": "world_091",
+    "name": "Bras\u00edlia",
+    "country": "Brazil",
+    "fact": "A planned capital city designed in the shape of an airplane."
+  },
+  {
+    "id": "world_092",
+    "name": "Dubai",
+    "country": "UAE",
+    "fact": "Home to the Burj Khalifa, the world's tallest building."
+  },
+  {
+    "id": "world_093",
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "fact": "Capital of Uzbekistan on the ancient Silk Road."
+  },
+  {
+    "id": "world_094",
+    "name": "Jaipur",
+    "country": "India",
+    "fact": "The Pink City famous for forts and palaces."
+  },
+  {
+    "id": "world_095",
+    "name": "Recife",
+    "country": "Brazil",
+    "fact": "A coastal city called the Venice of Brazil."
+  },
+  {
+    "id": "world_096",
+    "name": "Changsha",
+    "country": "China",
+    "fact": "Known for spicy Hunan cuisine."
+  },
+  {
+    "id": "world_097",
+    "name": "Rawalpindi",
+    "country": "Pakistan",
+    "fact": "A twin city to the capital Islamabad."
+  },
+  {
+    "id": "world_098",
+    "name": "Hefei",
+    "country": "China",
+    "fact": "A growing science and education center."
+  },
+  {
+    "id": "world_099",
+    "name": "Kochi",
+    "country": "India",
+    "fact": "A historic spice port on India's southwest coast."
+  },
+  {
+    "id": "world_100",
+    "name": "Accra",
+    "country": "Ghana",
+    "fact": "Capital of Ghana on the Atlantic Ocean."
+  }
+]

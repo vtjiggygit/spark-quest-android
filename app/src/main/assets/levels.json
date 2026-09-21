@@ -1,0 +1,679 @@
+[
+  {
+    "id": 1,
+    "title": "Math Warm-Up 1",
+    "type": "MATH",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "topic": "mixed",
+      "count": 3
+    }
+  },
+  {
+    "id": 2,
+    "title": "Math Warm-Up 2",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "mixed",
+      "count": 3
+    }
+  },
+  {
+    "id": 3,
+    "title": "Math Warm-Up 3",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "mixed",
+      "count": 3
+    }
+  },
+  {
+    "id": 4,
+    "title": "Math Warm-Up 4",
+    "type": "MATH",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "topic": "mixed",
+      "count": 3
+    }
+  },
+  {
+    "id": 5,
+    "title": "Math Warm-Up 5",
+    "type": "MATH",
+    "difficulty": 5,
+    "points": 35,
+    "payload": {
+      "topic": "mixed",
+      "count": 3
+    }
+  },
+  {
+    "id": 6,
+    "title": "Capital Quest 1",
+    "type": "CAPITAL",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 7,
+    "title": "Capital Quest 2",
+    "type": "CAPITAL",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 8,
+    "title": "Capital Quest 3",
+    "type": "CAPITAL",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 9,
+    "title": "Capital Quest 4",
+    "type": "CAPITAL",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 10,
+    "title": "Logo Detective 1",
+    "type": "LOGO",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 11,
+    "title": "Logo Detective 2",
+    "type": "LOGO",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 12,
+    "title": "Logo Detective 3",
+    "type": "LOGO",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 13,
+    "title": "Logo Detective 4",
+    "type": "LOGO",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 14,
+    "title": "Logo Detective 5",
+    "type": "LOGO",
+    "difficulty": 5,
+    "points": 35,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 15,
+    "title": "USA City Scout 1",
+    "type": "USA_CITY",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 16,
+    "title": "USA City Scout 2",
+    "type": "USA_CITY",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 17,
+    "title": "USA City Scout 3",
+    "type": "USA_CITY",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 18,
+    "title": "Match Magic 1",
+    "type": "MATCH",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "pairs": 5
+    }
+  },
+  {
+    "id": 19,
+    "title": "Match Magic 2",
+    "type": "MATCH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "pairs": 6
+    }
+  },
+  {
+    "id": 20,
+    "title": "Match Magic 3",
+    "type": "MATCH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "pairs": 7
+    }
+  },
+  {
+    "id": 21,
+    "title": "Shape Explorer 1",
+    "type": "GEOMETRY",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 22,
+    "title": "Shape Explorer 2",
+    "type": "GEOMETRY",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 23,
+    "title": "Shape Explorer 3",
+    "type": "GEOMETRY",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 24,
+    "title": "Travel Memories 1",
+    "type": "TRAVEL",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "count": 2
+    }
+  },
+  {
+    "id": 25,
+    "title": "Travel Memories 2",
+    "type": "TRAVEL",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "count": 2
+    }
+  },
+  {
+    "id": 26,
+    "title": "Travel Memories 3",
+    "type": "TRAVEL",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 2
+    }
+  },
+  {
+    "id": 27,
+    "title": "Travel Memories 4",
+    "type": "TRAVEL",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 2
+    }
+  },
+  {
+    "id": 28,
+    "title": "World Wanderer 1",
+    "type": "WORLD_FACT",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 29,
+    "title": "World Wanderer 2",
+    "type": "WORLD_FACT",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 30,
+    "title": "World Wanderer 3",
+    "type": "WORLD_FACT",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 31,
+    "title": "Puzzle Pieces 1",
+    "type": "JIGSAW",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {
+      "grid": 3
+    }
+  },
+  {
+    "id": 32,
+    "title": "Puzzle Pieces 2",
+    "type": "JIGSAW",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "grid": 4
+    }
+  },
+  {
+    "id": 33,
+    "title": "Puzzle Pieces 3",
+    "type": "JIGSAW",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "grid": 5
+    }
+  },
+  {
+    "id": 34,
+    "title": "Tic-Tac-Toe Challenge",
+    "type": "TICTACTOE_AI",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {}
+  },
+  {
+    "id": 35,
+    "title": "Tic-Tac-Toe Duo",
+    "type": "TICTACTOE_2P",
+    "difficulty": 1,
+    "points": 15,
+    "payload": {}
+  },
+  {
+    "id": 36,
+    "title": "Fraction Fun 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "fractions",
+      "count": 3
+    }
+  },
+  {
+    "id": 37,
+    "title": "Fraction Fun 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "fractions",
+      "count": 3
+    }
+  },
+  {
+    "id": 38,
+    "title": "Decimal Dash 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "decimals",
+      "count": 3
+    }
+  },
+  {
+    "id": 39,
+    "title": "Decimal Dash 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "decimals",
+      "count": 3
+    }
+  },
+  {
+    "id": 40,
+    "title": "Percent Power 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "percentages",
+      "count": 3
+    }
+  },
+  {
+    "id": 41,
+    "title": "Percent Power 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "percentages",
+      "count": 3
+    }
+  },
+  {
+    "id": 42,
+    "title": "Ratio Rally 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "ratios",
+      "count": 3
+    }
+  },
+  {
+    "id": 43,
+    "title": "Ratio Rally 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "ratios",
+      "count": 3
+    }
+  },
+  {
+    "id": 44,
+    "title": "Area Ace 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "area",
+      "count": 3
+    }
+  },
+  {
+    "id": 45,
+    "title": "Area Ace 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "area",
+      "count": 3
+    }
+  },
+  {
+    "id": 46,
+    "title": "Perimeter Pro 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "perimeter",
+      "count": 3
+    }
+  },
+  {
+    "id": 47,
+    "title": "Perimeter Pro 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "perimeter",
+      "count": 3
+    }
+  },
+  {
+    "id": 48,
+    "title": "Order of Ops 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "order",
+      "count": 3
+    }
+  },
+  {
+    "id": 49,
+    "title": "Order of Ops 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "order",
+      "count": 3
+    }
+  },
+  {
+    "id": 50,
+    "title": "Word Problems 1",
+    "type": "MATH",
+    "difficulty": 2,
+    "points": 20,
+    "payload": {
+      "topic": "word",
+      "count": 3
+    }
+  },
+  {
+    "id": 51,
+    "title": "Word Problems 2",
+    "type": "MATH",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "topic": "word",
+      "count": 3
+    }
+  },
+  {
+    "id": 52,
+    "title": "Brand Brain 1",
+    "type": "LOGO",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 5
+    }
+  },
+  {
+    "id": 53,
+    "title": "Brand Brain 2",
+    "type": "LOGO",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 5
+    }
+  },
+  {
+    "id": 54,
+    "title": "Brand Brain 3",
+    "type": "LOGO",
+    "difficulty": 5,
+    "points": 35,
+    "payload": {
+      "count": 5
+    }
+  },
+  {
+    "id": 55,
+    "title": "State Master 1",
+    "type": "CAPITAL",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 56,
+    "title": "State Master 2",
+    "type": "CAPITAL",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 57,
+    "title": "Grand Logo Quiz",
+    "type": "LOGO",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 6
+    }
+  },
+  {
+    "id": 58,
+    "title": "Geography Finale",
+    "type": "CAPITAL",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 5
+    }
+  },
+  {
+    "id": 59,
+    "title": "Math Marathon",
+    "type": "MATH",
+    "difficulty": 5,
+    "points": 35,
+    "payload": {
+      "topic": "mixed",
+      "count": 5
+    }
+  },
+  {
+    "id": 60,
+    "title": "World Champion",
+    "type": "WORLD_FACT",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 61,
+    "title": "Travel Trophy",
+    "type": "TRAVEL",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {
+      "count": 3
+    }
+  },
+  {
+    "id": 62,
+    "title": "Ultimate Match",
+    "type": "MATCH",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "pairs": 8
+    }
+  },
+  {
+    "id": 63,
+    "title": "Mega Puzzle",
+    "type": "JIGSAW",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "grid": 4
+    }
+  },
+  {
+    "id": 64,
+    "title": "Shape Showdown",
+    "type": "GEOMETRY",
+    "difficulty": 4,
+    "points": 30,
+    "payload": {
+      "count": 4
+    }
+  },
+  {
+    "id": 65,
+    "title": "Final Tic-Tac-Toe",
+    "type": "TICTACTOE_AI",
+    "difficulty": 3,
+    "points": 25,
+    "payload": {}
+  },
+  {
+    "id": 66,
+    "title": "Spark Quest Finale",
+    "type": "MATH",
+    "difficulty": 5,
+    "points": 35,
+    "payload": {
+      "topic": "mixed",
+      "count": 5
+    }
+  }
+]

@@ -1,0 +1,8802 @@
+[
+  {
+    "id": "logo_0001",
+    "name": "Google",
+    "category": "tech",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "GO"
+  },
+  {
+    "id": "logo_0002",
+    "name": "Apple",
+    "category": "tech",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0003",
+    "name": "Microsoft",
+    "category": "tech",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "MI"
+  },
+  {
+    "id": "logo_0004",
+    "name": "Amazon",
+    "category": "retail",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "AM"
+  },
+  {
+    "id": "logo_0005",
+    "name": "Netflix",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "NE"
+  },
+  {
+    "id": "logo_0006",
+    "name": "Spotify",
+    "category": "media",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0007",
+    "name": "Disney",
+    "category": "media",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "DI"
+  },
+  {
+    "id": "logo_0008",
+    "name": "Nike",
+    "category": "sports",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "NI"
+  },
+  {
+    "id": "logo_0009",
+    "name": "Adidas",
+    "category": "sports",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "AD"
+  },
+  {
+    "id": "logo_0010",
+    "name": "Puma",
+    "category": "sports",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "PU"
+  },
+  {
+    "id": "logo_0011",
+    "name": "Under Armour",
+    "category": "sports",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "UA"
+  },
+  {
+    "id": "logo_0012",
+    "name": "Starbucks",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0013",
+    "name": "McDonalds",
+    "category": "food",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0014",
+    "name": "Subway",
+    "category": "food",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "SU"
+  },
+  {
+    "id": "logo_0015",
+    "name": "Chipotle",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0016",
+    "name": "Target",
+    "category": "retail",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "TA"
+  },
+  {
+    "id": "logo_0017",
+    "name": "Walmart",
+    "category": "retail",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "WA"
+  },
+  {
+    "id": "logo_0018",
+    "name": "Costco",
+    "category": "retail",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0019",
+    "name": "IKEA",
+    "category": "retail",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "IK"
+  },
+  {
+    "id": "logo_0020",
+    "name": "Home Depot",
+    "category": "retail",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "HD"
+  },
+  {
+    "id": "logo_0021",
+    "name": "Best Buy",
+    "category": "retail",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0022",
+    "name": "Uber",
+    "category": "tech",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "UB"
+  },
+  {
+    "id": "logo_0023",
+    "name": "Lyft",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "LY"
+  },
+  {
+    "id": "logo_0024",
+    "name": "Airbnb",
+    "category": "travel",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "AI"
+  },
+  {
+    "id": "logo_0025",
+    "name": "Expedia",
+    "category": "travel",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "EX"
+  },
+  {
+    "id": "logo_0026",
+    "name": "Delta",
+    "category": "travel",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "DE"
+  },
+  {
+    "id": "logo_0027",
+    "name": "United",
+    "category": "travel",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "UN"
+  },
+  {
+    "id": "logo_0028",
+    "name": "Southwest",
+    "category": "travel",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "SO"
+  },
+  {
+    "id": "logo_0029",
+    "name": "Tesla",
+    "category": "auto",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "TE"
+  },
+  {
+    "id": "logo_0030",
+    "name": "Toyota",
+    "category": "auto",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "TO"
+  },
+  {
+    "id": "logo_0031",
+    "name": "Honda",
+    "category": "auto",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "HO"
+  },
+  {
+    "id": "logo_0032",
+    "name": "Ford",
+    "category": "auto",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "FO"
+  },
+  {
+    "id": "logo_0033",
+    "name": "BMW",
+    "category": "auto",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "BM"
+  },
+  {
+    "id": "logo_0034",
+    "name": "Mercedes",
+    "category": "auto",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "ME"
+  },
+  {
+    "id": "logo_0035",
+    "name": "Volkswagen",
+    "category": "auto",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "VO"
+  },
+  {
+    "id": "logo_0036",
+    "name": "Samsung",
+    "category": "tech",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "SA"
+  },
+  {
+    "id": "logo_0037",
+    "name": "Sony",
+    "category": "tech",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "SO"
+  },
+  {
+    "id": "logo_0038",
+    "name": "LG",
+    "category": "tech",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "LG"
+  },
+  {
+    "id": "logo_0039",
+    "name": "Intel",
+    "category": "tech",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "IN"
+  },
+  {
+    "id": "logo_0040",
+    "name": "Nvidia",
+    "category": "tech",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "NV"
+  },
+  {
+    "id": "logo_0041",
+    "name": "Adobe",
+    "category": "tech",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "AD"
+  },
+  {
+    "id": "logo_0042",
+    "name": "Oracle",
+    "category": "tech",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "OR"
+  },
+  {
+    "id": "logo_0043",
+    "name": "IBM",
+    "category": "tech",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "IB"
+  },
+  {
+    "id": "logo_0044",
+    "name": "Cisco",
+    "category": "tech",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "CI"
+  },
+  {
+    "id": "logo_0045",
+    "name": "Dell",
+    "category": "tech",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "DE"
+  },
+  {
+    "id": "logo_0046",
+    "name": "HP",
+    "category": "tech",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "HP"
+  },
+  {
+    "id": "logo_0047",
+    "name": "Lenovo",
+    "category": "tech",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "LE"
+  },
+  {
+    "id": "logo_0048",
+    "name": "Asus",
+    "category": "tech",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0049",
+    "name": "Acer",
+    "category": "tech",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0050",
+    "name": "Canon",
+    "category": "tech",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CA"
+  },
+  {
+    "id": "logo_0051",
+    "name": "Nikon",
+    "category": "tech",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "NI"
+  },
+  {
+    "id": "logo_0052",
+    "name": "GoPro",
+    "category": "tech",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "GO"
+  },
+  {
+    "id": "logo_0053",
+    "name": "Fitbit",
+    "category": "tech",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "FI"
+  },
+  {
+    "id": "logo_0054",
+    "name": "Garmin",
+    "category": "tech",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "GA"
+  },
+  {
+    "id": "logo_0055",
+    "name": "Xbox",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "XB"
+  },
+  {
+    "id": "logo_0056",
+    "name": "PlayStation",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0057",
+    "name": "Nintendo",
+    "category": "games",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "NI"
+  },
+  {
+    "id": "logo_0058",
+    "name": "Roblox",
+    "category": "games",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "RO"
+  },
+  {
+    "id": "logo_0059",
+    "name": "Minecraft",
+    "category": "games",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "MI"
+  },
+  {
+    "id": "logo_0060",
+    "name": "Fortnite",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "FO"
+  },
+  {
+    "id": "logo_0061",
+    "name": "LEGO",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "LE"
+  },
+  {
+    "id": "logo_0062",
+    "name": "Hasbro",
+    "category": "toys",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "HA"
+  },
+  {
+    "id": "logo_0063",
+    "name": "Mattel",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0064",
+    "name": "Barbie",
+    "category": "toys",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "BA"
+  },
+  {
+    "id": "logo_0065",
+    "name": "Hot Wheels",
+    "category": "toys",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "HW"
+  },
+  {
+    "id": "logo_0066",
+    "name": "Pepsi",
+    "category": "drinks",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "PE"
+  },
+  {
+    "id": "logo_0067",
+    "name": "Coca-Cola",
+    "category": "drinks",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0068",
+    "name": "Sprite",
+    "category": "drinks",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0069",
+    "name": "Fanta",
+    "category": "drinks",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "FA"
+  },
+  {
+    "id": "logo_0070",
+    "name": "Gatorade",
+    "category": "drinks",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "GA"
+  },
+  {
+    "id": "logo_0071",
+    "name": "Red Bull",
+    "category": "drinks",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0072",
+    "name": "Dunkin",
+    "category": "food",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "DU"
+  },
+  {
+    "id": "logo_0073",
+    "name": "Dominos",
+    "category": "food",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "DO"
+  },
+  {
+    "id": "logo_0074",
+    "name": "Pizza Hut",
+    "category": "food",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "PH"
+  },
+  {
+    "id": "logo_0075",
+    "name": "KFC",
+    "category": "food",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "KF"
+  },
+  {
+    "id": "logo_0076",
+    "name": "Taco Bell",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "TB"
+  },
+  {
+    "id": "logo_0077",
+    "name": "Wendy's",
+    "category": "food",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "WE"
+  },
+  {
+    "id": "logo_0078",
+    "name": "Burger King",
+    "category": "food",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "BK"
+  },
+  {
+    "id": "logo_0079",
+    "name": "Chick-fil-A",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CF"
+  },
+  {
+    "id": "logo_0080",
+    "name": "Panera",
+    "category": "food",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "PA"
+  },
+  {
+    "id": "logo_0081",
+    "name": "Whole Foods",
+    "category": "retail",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "WF"
+  },
+  {
+    "id": "logo_0082",
+    "name": "Trader Joe's",
+    "category": "retail",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "TJ"
+  },
+  {
+    "id": "logo_0083",
+    "name": "CVS",
+    "category": "retail",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "CV"
+  },
+  {
+    "id": "logo_0084",
+    "name": "Walgreens",
+    "category": "retail",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "WA"
+  },
+  {
+    "id": "logo_0085",
+    "name": "Sephora",
+    "category": "retail",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "SE"
+  },
+  {
+    "id": "logo_0086",
+    "name": "Ulta",
+    "category": "retail",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "UL"
+  },
+  {
+    "id": "logo_0087",
+    "name": "H&M",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "HM"
+  },
+  {
+    "id": "logo_0088",
+    "name": "Zara",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "ZA"
+  },
+  {
+    "id": "logo_0089",
+    "name": "Gap",
+    "category": "fashion",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "GA"
+  },
+  {
+    "id": "logo_0090",
+    "name": "Old Navy",
+    "category": "fashion",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "ON"
+  },
+  {
+    "id": "logo_0091",
+    "name": "Uniqlo",
+    "category": "fashion",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "UN"
+  },
+  {
+    "id": "logo_0092",
+    "name": "Forever 21",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "F2"
+  },
+  {
+    "id": "logo_0093",
+    "name": "Nike Run",
+    "category": "sports",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "NR"
+  },
+  {
+    "id": "logo_0094",
+    "name": "Reebok",
+    "category": "sports",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "RE"
+  },
+  {
+    "id": "logo_0095",
+    "name": "New Balance",
+    "category": "sports",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "NB"
+  },
+  {
+    "id": "logo_0096",
+    "name": "Converse",
+    "category": "sports",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0097",
+    "name": "Vans",
+    "category": "fashion",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "VA"
+  },
+  {
+    "id": "logo_0098",
+    "name": "Crocs",
+    "category": "fashion",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CR"
+  },
+  {
+    "id": "logo_0099",
+    "name": "Ray-Ban",
+    "category": "fashion",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0100",
+    "name": "Oakley",
+    "category": "sports",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "OA"
+  },
+  {
+    "id": "logo_0101",
+    "name": "Visa",
+    "category": "finance",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "VI"
+  },
+  {
+    "id": "logo_0102",
+    "name": "Mastercard",
+    "category": "finance",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0103",
+    "name": "PayPal",
+    "category": "finance",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "PA"
+  },
+  {
+    "id": "logo_0104",
+    "name": "Venmo",
+    "category": "finance",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "VE"
+  },
+  {
+    "id": "logo_0105",
+    "name": "Chase",
+    "category": "finance",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0106",
+    "name": "Bank of America",
+    "category": "finance",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "BO"
+  },
+  {
+    "id": "logo_0107",
+    "name": "Wells Fargo",
+    "category": "finance",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "WF"
+  },
+  {
+    "id": "logo_0108",
+    "name": "American Express",
+    "category": "finance",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "AE"
+  },
+  {
+    "id": "logo_0109",
+    "name": "Discover",
+    "category": "finance",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "DI"
+  },
+  {
+    "id": "logo_0110",
+    "name": "Square",
+    "category": "finance",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "SQ"
+  },
+  {
+    "id": "logo_0111",
+    "name": "Twitter",
+    "category": "social",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "TW"
+  },
+  {
+    "id": "logo_0112",
+    "name": "Instagram",
+    "category": "social",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "IN"
+  },
+  {
+    "id": "logo_0113",
+    "name": "Facebook",
+    "category": "social",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "FA"
+  },
+  {
+    "id": "logo_0114",
+    "name": "TikTok",
+    "category": "social",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "TI"
+  },
+  {
+    "id": "logo_0115",
+    "name": "Snapchat",
+    "category": "social",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0116",
+    "name": "YouTube",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "YO"
+  },
+  {
+    "id": "logo_0117",
+    "name": "Twitch",
+    "category": "media",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TW"
+  },
+  {
+    "id": "logo_0118",
+    "name": "Hulu",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "HU"
+  },
+  {
+    "id": "logo_0119",
+    "name": "HBO",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "HB"
+  },
+  {
+    "id": "logo_0120",
+    "name": "Paramount",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PA"
+  },
+  {
+    "id": "logo_0121",
+    "name": "Warner Bros",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "WB"
+  },
+  {
+    "id": "logo_0122",
+    "name": "Universal",
+    "category": "media",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "UN"
+  },
+  {
+    "id": "logo_0123",
+    "name": "Pixar",
+    "category": "media",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "PI"
+  },
+  {
+    "id": "logo_0124",
+    "name": "Marvel",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0125",
+    "name": "DC Comics",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "DC"
+  },
+  {
+    "id": "logo_0126",
+    "name": "NASA",
+    "category": "science",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "NA"
+  },
+  {
+    "id": "logo_0127",
+    "name": "SpaceX",
+    "category": "science",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0128",
+    "name": "National Geographic",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "NG"
+  },
+  {
+    "id": "logo_0129",
+    "name": "Discovery",
+    "category": "media",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "DI"
+  },
+  {
+    "id": "logo_0130",
+    "name": "PBS",
+    "category": "media",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_0131",
+    "name": "NPR",
+    "category": "media",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "NP"
+  },
+  {
+    "id": "logo_0132",
+    "name": "CNN",
+    "category": "media",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "CN"
+  },
+  {
+    "id": "logo_0133",
+    "name": "BBC",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0134",
+    "name": "The New York Times",
+    "category": "media",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "TN"
+  },
+  {
+    "id": "logo_0135",
+    "name": "Washington Post",
+    "category": "media",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "WP"
+  },
+  {
+    "id": "logo_0136",
+    "name": "FedEx",
+    "category": "shipping",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "FE"
+  },
+  {
+    "id": "logo_0137",
+    "name": "UPS",
+    "category": "shipping",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "UP"
+  },
+  {
+    "id": "logo_0138",
+    "name": "USPS",
+    "category": "shipping",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "US"
+  },
+  {
+    "id": "logo_0139",
+    "name": "DHL",
+    "category": "shipping",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "DH"
+  },
+  {
+    "id": "logo_0140",
+    "name": "Amazon Prime",
+    "category": "retail",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0141",
+    "name": "eBay",
+    "category": "retail",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "EB"
+  },
+  {
+    "id": "logo_0142",
+    "name": "Etsy",
+    "category": "retail",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "ET"
+  },
+  {
+    "id": "logo_0143",
+    "name": "Shopify",
+    "category": "tech",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0144",
+    "name": "WordPress",
+    "category": "tech",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "WO"
+  },
+  {
+    "id": "logo_0145",
+    "name": "Dropbox",
+    "category": "tech",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "DR"
+  },
+  {
+    "id": "logo_0146",
+    "name": "Slack",
+    "category": "tech",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "SL"
+  },
+  {
+    "id": "logo_0147",
+    "name": "Zoom",
+    "category": "tech",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "ZO"
+  },
+  {
+    "id": "logo_0148",
+    "name": "Skype",
+    "category": "tech",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "SK"
+  },
+  {
+    "id": "logo_0149",
+    "name": "WhatsApp",
+    "category": "social",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "WH"
+  },
+  {
+    "id": "logo_0150",
+    "name": "Telegram",
+    "category": "social",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "TE"
+  },
+  {
+    "id": "logo_0151",
+    "name": "Discord",
+    "category": "social",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "DI"
+  },
+  {
+    "id": "logo_0152",
+    "name": "Reddit",
+    "category": "social",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "RE"
+  },
+  {
+    "id": "logo_0153",
+    "name": "Pinterest",
+    "category": "social",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "PI"
+  },
+  {
+    "id": "logo_0154",
+    "name": "LinkedIn",
+    "category": "social",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "LI"
+  },
+  {
+    "id": "logo_0155",
+    "name": "Tumblr",
+    "category": "social",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "TU"
+  },
+  {
+    "id": "logo_0156",
+    "name": "Duolingo",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "DU"
+  },
+  {
+    "id": "logo_0157",
+    "name": "Khan Academy",
+    "category": "edu",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "KA"
+  },
+  {
+    "id": "logo_0158",
+    "name": "Coursera",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0159",
+    "name": "Udemy",
+    "category": "edu",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "UD"
+  },
+  {
+    "id": "logo_0160",
+    "name": "Quizlet",
+    "category": "edu",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "QU"
+  },
+  {
+    "id": "logo_0161",
+    "name": "Scholastic",
+    "category": "edu",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0162",
+    "name": "Pearson",
+    "category": "edu",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "PE"
+  },
+  {
+    "id": "logo_0163",
+    "name": "Britannica",
+    "category": "edu",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "BR"
+  },
+  {
+    "id": "logo_0164",
+    "name": "Wikipedia",
+    "category": "edu",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "WI"
+  },
+  {
+    "id": "logo_0165",
+    "name": "BrainPOP",
+    "category": "edu",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "BR"
+  },
+  {
+    "id": "logo_0166",
+    "name": "Crayola",
+    "category": "toys",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "CR"
+  },
+  {
+    "id": "logo_0167",
+    "name": "Sharpie",
+    "category": "toys",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0168",
+    "name": "Post-it",
+    "category": "office",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "PI"
+  },
+  {
+    "id": "logo_0169",
+    "name": "Scotch",
+    "category": "office",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0170",
+    "name": "3M",
+    "category": "office",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "3M"
+  },
+  {
+    "id": "logo_0171",
+    "name": "Kleenex",
+    "category": "home",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "KL"
+  },
+  {
+    "id": "logo_0172",
+    "name": "Tide",
+    "category": "home",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "TI"
+  },
+  {
+    "id": "logo_0173",
+    "name": "Downy",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "DO"
+  },
+  {
+    "id": "logo_0174",
+    "name": "Dawn",
+    "category": "home",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "DA"
+  },
+  {
+    "id": "logo_0175",
+    "name": "Lysol",
+    "category": "home",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "LY"
+  },
+  {
+    "id": "logo_0176",
+    "name": "Clorox",
+    "category": "home",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0177",
+    "name": "Glad",
+    "category": "home",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "GL"
+  },
+  {
+    "id": "logo_0178",
+    "name": "Ziploc",
+    "category": "home",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "ZI"
+  },
+  {
+    "id": "logo_0179",
+    "name": "Bounty",
+    "category": "home",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "BO"
+  },
+  {
+    "id": "logo_0180",
+    "name": "Charmin",
+    "category": "home",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0181",
+    "name": "Crest",
+    "category": "home",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "CR"
+  },
+  {
+    "id": "logo_0182",
+    "name": "Colgate",
+    "category": "home",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0183",
+    "name": "Oral-B",
+    "category": "home",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0184",
+    "name": "Listerine",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "LI"
+  },
+  {
+    "id": "logo_0185",
+    "name": "Band-Aid",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "BA"
+  },
+  {
+    "id": "logo_0186",
+    "name": "Advil",
+    "category": "health",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "AD"
+  },
+  {
+    "id": "logo_0187",
+    "name": "Tylenol",
+    "category": "health",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "TY"
+  },
+  {
+    "id": "logo_0188",
+    "name": "CVS Pharmacy",
+    "category": "health",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0189",
+    "name": "Rite Aid",
+    "category": "health",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "RA"
+  },
+  {
+    "id": "logo_0190",
+    "name": "Johnson & Johnson",
+    "category": "health",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "JJ"
+  },
+  {
+    "id": "logo_0191",
+    "name": "Nestle",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "NE"
+  },
+  {
+    "id": "logo_0192",
+    "name": "Kraft",
+    "category": "food",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "KR"
+  },
+  {
+    "id": "logo_0193",
+    "name": "Heinz",
+    "category": "food",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "HE"
+  },
+  {
+    "id": "logo_0194",
+    "name": "Campbell's",
+    "category": "food",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CA"
+  },
+  {
+    "id": "logo_0195",
+    "name": "General Mills",
+    "category": "food",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "GM"
+  },
+  {
+    "id": "logo_0196",
+    "name": "Kellogg's",
+    "category": "food",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "KE"
+  },
+  {
+    "id": "logo_0197",
+    "name": "Cheerios",
+    "category": "food",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0198",
+    "name": "Lucky Charms",
+    "category": "food",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0199",
+    "name": "Frosted Flakes",
+    "category": "food",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "FF"
+  },
+  {
+    "id": "logo_0200",
+    "name": "Oreos",
+    "category": "food",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "OR"
+  },
+  {
+    "id": "logo_0201",
+    "name": "Nabisco",
+    "category": "food",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "NA"
+  },
+  {
+    "id": "logo_0202",
+    "name": "Lay's",
+    "category": "food",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "LA"
+  },
+  {
+    "id": "logo_0203",
+    "name": "Doritos",
+    "category": "food",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "DO"
+  },
+  {
+    "id": "logo_0204",
+    "name": "Cheetos",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0205",
+    "name": "Pringles",
+    "category": "food",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "PR"
+  },
+  {
+    "id": "logo_0206",
+    "name": "Hershey's",
+    "category": "food",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "HE"
+  },
+  {
+    "id": "logo_0207",
+    "name": "M&M's",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "MM"
+  },
+  {
+    "id": "logo_0208",
+    "name": "Snickers",
+    "category": "food",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0209",
+    "name": "KitKat",
+    "category": "food",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "KI"
+  },
+  {
+    "id": "logo_0210",
+    "name": "Twix",
+    "category": "food",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "TW"
+  },
+  {
+    "id": "logo_0211",
+    "name": "Reese's",
+    "category": "food",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "RE"
+  },
+  {
+    "id": "logo_0212",
+    "name": "Skittles",
+    "category": "food",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "SK"
+  },
+  {
+    "id": "logo_0213",
+    "name": "Starburst",
+    "category": "food",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0214",
+    "name": "Jelly Belly",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "JB"
+  },
+  {
+    "id": "logo_0215",
+    "name": "Haribo",
+    "category": "food",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "HA"
+  },
+  {
+    "id": "logo_0216",
+    "name": "Ben & Jerry's",
+    "category": "food",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BJ"
+  },
+  {
+    "id": "logo_0217",
+    "name": "Haagen-Dazs",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "HD"
+  },
+  {
+    "id": "logo_0218",
+    "name": "Baskin-Robbins",
+    "category": "food",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "BR"
+  },
+  {
+    "id": "logo_0219",
+    "name": "Dairy Queen",
+    "category": "food",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "DQ"
+  },
+  {
+    "id": "logo_0220",
+    "name": "Cold Stone",
+    "category": "food",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0221",
+    "name": "Yeti",
+    "category": "outdoor",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "YE"
+  },
+  {
+    "id": "logo_0222",
+    "name": "Patagonia",
+    "category": "outdoor",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "PA"
+  },
+  {
+    "id": "logo_0223",
+    "name": "The North Face",
+    "category": "outdoor",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "TN"
+  },
+  {
+    "id": "logo_0224",
+    "name": "Columbia",
+    "category": "outdoor",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0225",
+    "name": "REI",
+    "category": "outdoor",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "RE"
+  },
+  {
+    "id": "logo_0226",
+    "name": "Coleman",
+    "category": "outdoor",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0227",
+    "name": "Osprey",
+    "category": "outdoor",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0228",
+    "name": "Hydro Flask",
+    "category": "outdoor",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "HF"
+  },
+  {
+    "id": "logo_0229",
+    "name": "CamelBak",
+    "category": "outdoor",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "CA"
+  },
+  {
+    "id": "logo_0230",
+    "name": "Keen",
+    "category": "outdoor",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "KE"
+  },
+  {
+    "id": "logo_0231",
+    "name": "Jeep",
+    "category": "auto",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "JE"
+  },
+  {
+    "id": "logo_0232",
+    "name": "Chevy",
+    "category": "auto",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0233",
+    "name": "GMC",
+    "category": "auto",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "GM"
+  },
+  {
+    "id": "logo_0234",
+    "name": "Dodge",
+    "category": "auto",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "DO"
+  },
+  {
+    "id": "logo_0235",
+    "name": "Ram",
+    "category": "auto",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "RA"
+  },
+  {
+    "id": "logo_0236",
+    "name": "Subaru",
+    "category": "auto",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "SU"
+  },
+  {
+    "id": "logo_0237",
+    "name": "Mazda",
+    "category": "auto",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0238",
+    "name": "Nissan",
+    "category": "auto",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "NI"
+  },
+  {
+    "id": "logo_0239",
+    "name": "Hyundai",
+    "category": "auto",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "HY"
+  },
+  {
+    "id": "logo_0240",
+    "name": "Kia",
+    "category": "auto",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "KI"
+  },
+  {
+    "id": "logo_0241",
+    "name": "Porsche",
+    "category": "auto",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "PO"
+  },
+  {
+    "id": "logo_0242",
+    "name": "Ferrari",
+    "category": "auto",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "FE"
+  },
+  {
+    "id": "logo_0243",
+    "name": "Lamborghini",
+    "category": "auto",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "LA"
+  },
+  {
+    "id": "logo_0244",
+    "name": "Audi",
+    "category": "auto",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "AU"
+  },
+  {
+    "id": "logo_0245",
+    "name": "Volvo",
+    "category": "auto",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "VO"
+  },
+  {
+    "id": "logo_0246",
+    "name": "Shell",
+    "category": "energy",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0247",
+    "name": "Exxon",
+    "category": "energy",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "EX"
+  },
+  {
+    "id": "logo_0248",
+    "name": "BP",
+    "category": "energy",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BP"
+  },
+  {
+    "id": "logo_0249",
+    "name": "Chevron",
+    "category": "energy",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0250",
+    "name": "Tesla Energy",
+    "category": "energy",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "TE"
+  },
+  {
+    "id": "logo_0251",
+    "name": "GE",
+    "category": "tech",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "GE"
+  },
+  {
+    "id": "logo_0252",
+    "name": "Siemens",
+    "category": "tech",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "SI"
+  },
+  {
+    "id": "logo_0253",
+    "name": "Bosch",
+    "category": "tech",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "BO"
+  },
+  {
+    "id": "logo_0254",
+    "name": "Philips",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "PH"
+  },
+  {
+    "id": "logo_0255",
+    "name": "Panasonic",
+    "category": "tech",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "PA"
+  },
+  {
+    "id": "logo_0256",
+    "name": "Sharp",
+    "category": "tech",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0257",
+    "name": "Toshiba",
+    "category": "tech",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "TO"
+  },
+  {
+    "id": "logo_0258",
+    "name": "Fujitsu",
+    "category": "tech",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "FU"
+  },
+  {
+    "id": "logo_0259",
+    "name": "Hitachi",
+    "category": "tech",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "HI"
+  },
+  {
+    "id": "logo_0260",
+    "name": "Kyocera",
+    "category": "tech",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "KY"
+  },
+  {
+    "id": "logo_0261",
+    "name": "Verizon",
+    "category": "telecom",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "VE"
+  },
+  {
+    "id": "logo_0262",
+    "name": "AT&T",
+    "category": "telecom",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "AT"
+  },
+  {
+    "id": "logo_0263",
+    "name": "T-Mobile",
+    "category": "telecom",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "TM"
+  },
+  {
+    "id": "logo_0264",
+    "name": "Sprint",
+    "category": "telecom",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0265",
+    "name": "Comcast",
+    "category": "telecom",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0266",
+    "name": "Spectrum",
+    "category": "telecom",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0267",
+    "name": "Xfinity",
+    "category": "telecom",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "XF"
+  },
+  {
+    "id": "logo_0268",
+    "name": "DirectTV",
+    "category": "media",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "DI"
+  },
+  {
+    "id": "logo_0269",
+    "name": "Dish",
+    "category": "media",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "DI"
+  },
+  {
+    "id": "logo_0270",
+    "name": "Roku",
+    "category": "media",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "RO"
+  },
+  {
+    "id": "logo_0271",
+    "name": "Fire TV",
+    "category": "tech",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "FT"
+  },
+  {
+    "id": "logo_0272",
+    "name": "Chromecast",
+    "category": "tech",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0273",
+    "name": "Apple TV",
+    "category": "tech",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AT"
+  },
+  {
+    "id": "logo_0274",
+    "name": "Kindle",
+    "category": "tech",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "KI"
+  },
+  {
+    "id": "logo_0275",
+    "name": "Audible",
+    "category": "media",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "AU"
+  },
+  {
+    "id": "logo_0276",
+    "name": "Prime Video",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "PV"
+  },
+  {
+    "id": "logo_0277",
+    "name": "Apple Music",
+    "category": "media",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AM"
+  },
+  {
+    "id": "logo_0278",
+    "name": "Pandora",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "PA"
+  },
+  {
+    "id": "logo_0279",
+    "name": "iHeartRadio",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "IH"
+  },
+  {
+    "id": "logo_0280",
+    "name": "SoundCloud",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "SO"
+  },
+  {
+    "id": "logo_0281",
+    "name": "Bandcamp",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "BA"
+  },
+  {
+    "id": "logo_0282",
+    "name": "Vimeo",
+    "category": "media",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "VI"
+  },
+  {
+    "id": "logo_0283",
+    "name": "Dailymotion",
+    "category": "media",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "DA"
+  },
+  {
+    "id": "logo_0284",
+    "name": "Imgur",
+    "category": "social",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "IM"
+  },
+  {
+    "id": "logo_0285",
+    "name": "Flickr",
+    "category": "social",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "FL"
+  },
+  {
+    "id": "logo_0286",
+    "name": "Behance",
+    "category": "social",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "BE"
+  },
+  {
+    "id": "logo_0287",
+    "name": "Dribbble",
+    "category": "social",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "DR"
+  },
+  {
+    "id": "logo_0288",
+    "name": "GitHub",
+    "category": "tech",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "GI"
+  },
+  {
+    "id": "logo_0289",
+    "name": "GitLab",
+    "category": "tech",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "GI"
+  },
+  {
+    "id": "logo_0290",
+    "name": "Bitbucket",
+    "category": "tech",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "BI"
+  },
+  {
+    "id": "logo_0291",
+    "name": "Stack Overflow",
+    "category": "tech",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "SO"
+  },
+  {
+    "id": "logo_0292",
+    "name": "Medium",
+    "category": "media",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "ME"
+  },
+  {
+    "id": "logo_0293",
+    "name": "Substack",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "SU"
+  },
+  {
+    "id": "logo_0294",
+    "name": "Quora",
+    "category": "social",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "QU"
+  },
+  {
+    "id": "logo_0295",
+    "name": "Goodreads",
+    "category": "social",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "GO"
+  },
+  {
+    "id": "logo_0296",
+    "name": "Audible Kids",
+    "category": "media",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "AK"
+  },
+  {
+    "id": "logo_0297",
+    "name": "Epic Books",
+    "category": "edu",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "EB"
+  },
+  {
+    "id": "logo_0298",
+    "name": "ABCmouse",
+    "category": "edu",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "AB"
+  },
+  {
+    "id": "logo_0299",
+    "name": "Prodigy",
+    "category": "edu",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "PR"
+  },
+  {
+    "id": "logo_0300",
+    "name": "IXL",
+    "category": "edu",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "IX"
+  },
+  {
+    "id": "logo_0301",
+    "name": "SplashLearn",
+    "category": "edu",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0302",
+    "name": "Mathletics",
+    "category": "edu",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0303",
+    "name": "Reading Eggs",
+    "category": "edu",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "RE"
+  },
+  {
+    "id": "logo_0304",
+    "name": "Starfall",
+    "category": "edu",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0305",
+    "name": "PBS Kids",
+    "category": "edu",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "PK"
+  },
+  {
+    "id": "logo_0306",
+    "name": "National Geographic Kids",
+    "category": "edu",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "NG"
+  },
+  {
+    "id": "logo_0307",
+    "name": "Highlights",
+    "category": "edu",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "HI"
+  },
+  {
+    "id": "logo_0308",
+    "name": "Ranger Rick",
+    "category": "edu",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "RR"
+  },
+  {
+    "id": "logo_0309",
+    "name": "Time for Kids",
+    "category": "edu",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TF"
+  },
+  {
+    "id": "logo_0310",
+    "name": "Scholastic News",
+    "category": "edu",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0311",
+    "name": "American Girl",
+    "category": "toys",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AG"
+  },
+  {
+    "id": "logo_0312",
+    "name": "Nerf",
+    "category": "toys",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "NE"
+  },
+  {
+    "id": "logo_0313",
+    "name": "Play-Doh",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "PD"
+  },
+  {
+    "id": "logo_0314",
+    "name": "Sculpey",
+    "category": "toys",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0315",
+    "name": "Mega Bloks",
+    "category": "toys",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0316",
+    "name": "K'NEX",
+    "category": "toys",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "K'"
+  },
+  {
+    "id": "logo_0317",
+    "name": "Brio",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "BR"
+  },
+  {
+    "id": "logo_0318",
+    "name": "Thomas & Friends",
+    "category": "toys",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "TF"
+  },
+  {
+    "id": "logo_0319",
+    "name": "Paw Patrol",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "PP"
+  },
+  {
+    "id": "logo_0320",
+    "name": "Peppa Pig",
+    "category": "toys",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "PP"
+  },
+  {
+    "id": "logo_0321",
+    "name": "Sesame Street",
+    "category": "media",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0322",
+    "name": "Dora",
+    "category": "media",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "DO"
+  },
+  {
+    "id": "logo_0323",
+    "name": "Bluey",
+    "category": "media",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0324",
+    "name": "Frozen",
+    "category": "media",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "FR"
+  },
+  {
+    "id": "logo_0325",
+    "name": "Moana",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "MO"
+  },
+  {
+    "id": "logo_0326",
+    "name": "Encanto",
+    "category": "media",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "EN"
+  },
+  {
+    "id": "logo_0327",
+    "name": "Coco",
+    "category": "media",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0328",
+    "name": "Toy Story",
+    "category": "media",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "TS"
+  },
+  {
+    "id": "logo_0329",
+    "name": "Finding Nemo",
+    "category": "media",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "FN"
+  },
+  {
+    "id": "logo_0330",
+    "name": "Inside Out",
+    "category": "media",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "IO"
+  },
+  {
+    "id": "logo_0331",
+    "name": "Zootopia",
+    "category": "media",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "ZO"
+  },
+  {
+    "id": "logo_0332",
+    "name": "Tangled",
+    "category": "media",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "TA"
+  },
+  {
+    "id": "logo_0333",
+    "name": "Brave",
+    "category": "media",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "BR"
+  },
+  {
+    "id": "logo_0334",
+    "name": "Up",
+    "category": "media",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "UP"
+  },
+  {
+    "id": "logo_0335",
+    "name": "Wall-E",
+    "category": "media",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "WE"
+  },
+  {
+    "id": "logo_0336",
+    "name": "Monsters Inc",
+    "category": "media",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "MI"
+  },
+  {
+    "id": "logo_0337",
+    "name": "Cars",
+    "category": "media",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "CA"
+  },
+  {
+    "id": "logo_0338",
+    "name": "Incredibles",
+    "category": "media",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "IN"
+  },
+  {
+    "id": "logo_0339",
+    "name": "Soul",
+    "category": "media",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "SO"
+  },
+  {
+    "id": "logo_0340",
+    "name": "Luca",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "LU"
+  },
+  {
+    "id": "logo_0341",
+    "name": "Turning Red",
+    "category": "media",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TR"
+  },
+  {
+    "id": "logo_0342",
+    "name": "Elemental",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "EL"
+  },
+  {
+    "id": "logo_0343",
+    "name": "Wish",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "WI"
+  },
+  {
+    "id": "logo_0344",
+    "name": "Mulan",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "MU"
+  },
+  {
+    "id": "logo_0345",
+    "name": "Aladdin",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "AL"
+  },
+  {
+    "id": "logo_0346",
+    "name": "Lion King",
+    "category": "media",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "LK"
+  },
+  {
+    "id": "logo_0347",
+    "name": "Beauty and the Beast",
+    "category": "media",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "BA"
+  },
+  {
+    "id": "logo_0348",
+    "name": "Little Mermaid",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "LM"
+  },
+  {
+    "id": "logo_0349",
+    "name": "Cinderella",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "CI"
+  },
+  {
+    "id": "logo_0350",
+    "name": "Snow White",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFFACD",
+    "monogram": "SW"
+  },
+  {
+    "id": "logo_0351",
+    "name": "Harry Potter",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "HP"
+  },
+  {
+    "id": "logo_0352",
+    "name": "Star Wars",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "SW"
+  },
+  {
+    "id": "logo_0353",
+    "name": "Indiana Jones",
+    "category": "media",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "IJ"
+  },
+  {
+    "id": "logo_0354",
+    "name": "Jurassic Park",
+    "category": "media",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "JP"
+  },
+  {
+    "id": "logo_0355",
+    "name": "Avatar",
+    "category": "media",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "AV"
+  },
+  {
+    "id": "logo_0356",
+    "name": "Pokemon",
+    "category": "games",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "PO"
+  },
+  {
+    "id": "logo_0357",
+    "name": "Mario",
+    "category": "games",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#98FB98",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0358",
+    "name": "Zelda",
+    "category": "games",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "ZE"
+  },
+  {
+    "id": "logo_0359",
+    "name": "Sonic",
+    "category": "games",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "SO"
+  },
+  {
+    "id": "logo_0360",
+    "name": "Pac-Man",
+    "category": "games",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "PM"
+  },
+  {
+    "id": "logo_0361",
+    "name": "Tetris",
+    "category": "games",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "TE"
+  },
+  {
+    "id": "logo_0362",
+    "name": "Candy Crush",
+    "category": "games",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0363",
+    "name": "Angry Birds",
+    "category": "games",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "AB"
+  },
+  {
+    "id": "logo_0364",
+    "name": "Clash of Clans",
+    "category": "games",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "CO"
+  },
+  {
+    "id": "logo_0365",
+    "name": "Among Us",
+    "category": "games",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "AU"
+  },
+  {
+    "id": "logo_0366",
+    "name": "Fall Guys",
+    "category": "games",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "FG"
+  },
+  {
+    "id": "logo_0367",
+    "name": "Animal Crossing",
+    "category": "games",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0368",
+    "name": "Stardew Valley",
+    "category": "games",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SV"
+  },
+  {
+    "id": "logo_0369",
+    "name": "Terraria",
+    "category": "games",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TE"
+  },
+  {
+    "id": "logo_0370",
+    "name": "Hearthstone",
+    "category": "games",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "HE"
+  },
+  {
+    "id": "logo_0371",
+    "name": "Brawl Stars",
+    "category": "games",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0372",
+    "name": "Clash Royale",
+    "category": "games",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CR"
+  },
+  {
+    "id": "logo_0373",
+    "name": "Subway Surfers",
+    "category": "games",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0374",
+    "name": "Temple Run",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "TR"
+  },
+  {
+    "id": "logo_0375",
+    "name": "Fruit Ninja",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "FN"
+  },
+  {
+    "id": "logo_0376",
+    "name": "Cut the Rope",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CT"
+  },
+  {
+    "id": "logo_0377",
+    "name": "Monument Valley",
+    "category": "games",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "MV"
+  },
+  {
+    "id": "logo_0378",
+    "name": "Alto's Odyssey",
+    "category": "games",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "AO"
+  },
+  {
+    "id": "logo_0379",
+    "name": "Crossy Road",
+    "category": "games",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "CR"
+  },
+  {
+    "id": "logo_0380",
+    "name": "Flappy Bird",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0381",
+    "name": "Opal Hub",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "OH"
+  },
+  {
+    "id": "logo_0382",
+    "name": "Crimson Learn",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0383",
+    "name": "Maple World",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "MW"
+  },
+  {
+    "id": "logo_0384",
+    "name": "Golden Avenue",
+    "category": "food",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "GA"
+  },
+  {
+    "id": "logo_0385",
+    "name": "Violet Den",
+    "category": "toys",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "VD"
+  },
+  {
+    "id": "logo_0386",
+    "name": "Glow Cafe",
+    "category": "edu",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "GC"
+  },
+  {
+    "id": "logo_0387",
+    "name": "Maple Square",
+    "category": "games",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0388",
+    "name": "Glow Lane",
+    "category": "edu",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "GL"
+  },
+  {
+    "id": "logo_0389",
+    "name": "Indigo Bites",
+    "category": "outdoor",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "IB"
+  },
+  {
+    "id": "logo_0390",
+    "name": "Fairy Kit",
+    "category": "home",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "FK"
+  },
+  {
+    "id": "logo_0391",
+    "name": "Violet Learn",
+    "category": "toys",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "VL"
+  },
+  {
+    "id": "logo_0392",
+    "name": "Teal Park",
+    "category": "media",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "TP"
+  },
+  {
+    "id": "logo_0393",
+    "name": "Magic Learn",
+    "category": "tech",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "ML"
+  },
+  {
+    "id": "logo_0394",
+    "name": "Honey Club",
+    "category": "food",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "HC"
+  },
+  {
+    "id": "logo_0395",
+    "name": "Pixel House",
+    "category": "food",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PH"
+  },
+  {
+    "id": "logo_0396",
+    "name": "Happy Crew",
+    "category": "games",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "HC"
+  },
+  {
+    "id": "logo_0397",
+    "name": "River Co",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "RC"
+  },
+  {
+    "id": "logo_0398",
+    "name": "Rose Hub",
+    "category": "media",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "RH"
+  },
+  {
+    "id": "logo_0399",
+    "name": "Pixel Lane",
+    "category": "fashion",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0400",
+    "name": "Opal Things",
+    "category": "sports",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "OT"
+  },
+  {
+    "id": "logo_0401",
+    "name": "Tulip Box",
+    "category": "food",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TB"
+  },
+  {
+    "id": "logo_0402",
+    "name": "Sunny Treats",
+    "category": "edu",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0403",
+    "name": "Aqua Quest",
+    "category": "food",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AQ"
+  },
+  {
+    "id": "logo_0404",
+    "name": "Maple Mart",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "MM"
+  },
+  {
+    "id": "logo_0405",
+    "name": "Forest Bay",
+    "category": "sports",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0406",
+    "name": "Mint Team",
+    "category": "sports",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "MT"
+  },
+  {
+    "id": "logo_0407",
+    "name": "Honey Treats",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "HT"
+  },
+  {
+    "id": "logo_0408",
+    "name": "Azure Sweets",
+    "category": "food",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0409",
+    "name": "Amber Bits",
+    "category": "tech",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "AB"
+  },
+  {
+    "id": "logo_0410",
+    "name": "Rose Craft",
+    "category": "tech",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "RC"
+  },
+  {
+    "id": "logo_0411",
+    "name": "Panda House",
+    "category": "fashion",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "PH"
+  },
+  {
+    "id": "logo_0412",
+    "name": "Opal Books",
+    "category": "outdoor",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0413",
+    "name": "Maple Sweets",
+    "category": "sports",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0414",
+    "name": "Aqua Studio",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0415",
+    "name": "Sunny Kids",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "SK"
+  },
+  {
+    "id": "logo_0416",
+    "name": "Forest Shop",
+    "category": "edu",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "FS"
+  },
+  {
+    "id": "logo_0417",
+    "name": "Tulip Games",
+    "category": "sports",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "TG"
+  },
+  {
+    "id": "logo_0418",
+    "name": "Honey Bites",
+    "category": "home",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "HB"
+  },
+  {
+    "id": "logo_0419",
+    "name": "Dream Bites",
+    "category": "home",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "DB"
+  },
+  {
+    "id": "logo_0420",
+    "name": "Coral Play",
+    "category": "tech",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0421",
+    "name": "Ocean Lane",
+    "category": "outdoor",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "OL"
+  },
+  {
+    "id": "logo_0422",
+    "name": "River Gear",
+    "category": "media",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "RG"
+  },
+  {
+    "id": "logo_0423",
+    "name": "Violet Home",
+    "category": "sports",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "VH"
+  },
+  {
+    "id": "logo_0424",
+    "name": "Owl Place",
+    "category": "food",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "OP"
+  },
+  {
+    "id": "logo_0425",
+    "name": "Teal Studio",
+    "category": "food",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "TS"
+  },
+  {
+    "id": "logo_0426",
+    "name": "Coral Bits",
+    "category": "tech",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0427",
+    "name": "Blush Sweets",
+    "category": "media",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0428",
+    "name": "Amber Shop",
+    "category": "media",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0429",
+    "name": "Cosmic Stuff",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0430",
+    "name": "Swan Play",
+    "category": "outdoor",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0431",
+    "name": "Spark Sweets",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0432",
+    "name": "Teal Learn",
+    "category": "sports",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "TL"
+  },
+  {
+    "id": "logo_0433",
+    "name": "Luna Quest",
+    "category": "media",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "LQ"
+  },
+  {
+    "id": "logo_0434",
+    "name": "Mint Bay",
+    "category": "toys",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0435",
+    "name": "Scarlet Play",
+    "category": "outdoor",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0436",
+    "name": "Teal Zone",
+    "category": "outdoor",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "TZ"
+  },
+  {
+    "id": "logo_0437",
+    "name": "Nova Bits",
+    "category": "fashion",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "NB"
+  },
+  {
+    "id": "logo_0438",
+    "name": "Opal Square",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0439",
+    "name": "Daisy Land",
+    "category": "sports",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "DL"
+  },
+  {
+    "id": "logo_0440",
+    "name": "Rose Street",
+    "category": "toys",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "RS"
+  },
+  {
+    "id": "logo_0441",
+    "name": "Amber Kids",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "AK"
+  },
+  {
+    "id": "logo_0442",
+    "name": "Glow Hub",
+    "category": "sports",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "GH"
+  },
+  {
+    "id": "logo_0443",
+    "name": "Lavender Fun",
+    "category": "edu",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "LF"
+  },
+  {
+    "id": "logo_0444",
+    "name": "Berry Craft",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0445",
+    "name": "Pixel Cafe",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_0446",
+    "name": "Cloud Avenue",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CA"
+  },
+  {
+    "id": "logo_0447",
+    "name": "Star Treats",
+    "category": "home",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0448",
+    "name": "Lily Park",
+    "category": "fashion",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "LP"
+  },
+  {
+    "id": "logo_0449",
+    "name": "Swan Stuff",
+    "category": "media",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0450",
+    "name": "Honey Avenue",
+    "category": "edu",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "HA"
+  },
+  {
+    "id": "logo_0451",
+    "name": "Indigo Fun",
+    "category": "media",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "IF"
+  },
+  {
+    "id": "logo_0452",
+    "name": "Silver Bites",
+    "category": "sports",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0453",
+    "name": "Kitten Street",
+    "category": "home",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "KS"
+  },
+  {
+    "id": "logo_0454",
+    "name": "Luna Craft",
+    "category": "edu",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0455",
+    "name": "Cloud Club",
+    "category": "toys",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0456",
+    "name": "Violet Lane",
+    "category": "edu",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "VL"
+  },
+  {
+    "id": "logo_0457",
+    "name": "Violet Kit",
+    "category": "toys",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "VK"
+  },
+  {
+    "id": "logo_0458",
+    "name": "Cloud Games",
+    "category": "toys",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0459",
+    "name": "Maple Shop",
+    "category": "toys",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0460",
+    "name": "Magic Shop",
+    "category": "outdoor",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0461",
+    "name": "Ocean Learn",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "OL"
+  },
+  {
+    "id": "logo_0462",
+    "name": "Star Goods",
+    "category": "games",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "SG"
+  },
+  {
+    "id": "logo_0463",
+    "name": "Bunny Craft",
+    "category": "home",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0464",
+    "name": "Lavender Nest",
+    "category": "edu",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "LN"
+  },
+  {
+    "id": "logo_0465",
+    "name": "Nova Mart",
+    "category": "media",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "NM"
+  },
+  {
+    "id": "logo_0466",
+    "name": "Happy Den",
+    "category": "media",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "HD"
+  },
+  {
+    "id": "logo_0467",
+    "name": "Panda Studio",
+    "category": "food",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_0468",
+    "name": "Berry Home",
+    "category": "sports",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BH"
+  },
+  {
+    "id": "logo_0469",
+    "name": "Lavender Mart",
+    "category": "edu",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "LM"
+  },
+  {
+    "id": "logo_0470",
+    "name": "Daisy Box",
+    "category": "outdoor",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "DB"
+  },
+  {
+    "id": "logo_0471",
+    "name": "Kitten World",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "KW"
+  },
+  {
+    "id": "logo_0472",
+    "name": "Peach Learn",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0473",
+    "name": "Ocean Shop",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0474",
+    "name": "Lavender Lane",
+    "category": "food",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "LL"
+  },
+  {
+    "id": "logo_0475",
+    "name": "Berry Bites",
+    "category": "outdoor",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0476",
+    "name": "Spark Cafe",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0477",
+    "name": "Mint Nest",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "MN"
+  },
+  {
+    "id": "logo_0478",
+    "name": "Bunny Bag",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0479",
+    "name": "Berry Park",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "BP"
+  },
+  {
+    "id": "logo_0480",
+    "name": "Spark House",
+    "category": "fashion",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0481",
+    "name": "Blush Bay",
+    "category": "fashion",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0482",
+    "name": "Jewel Books",
+    "category": "outdoor",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "JB"
+  },
+  {
+    "id": "logo_0483",
+    "name": "Silver Games",
+    "category": "home",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "SG"
+  },
+  {
+    "id": "logo_0484",
+    "name": "Coral Box",
+    "category": "fashion",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0485",
+    "name": "Honey Studio",
+    "category": "games",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "HS"
+  },
+  {
+    "id": "logo_0486",
+    "name": "Crimson Avenue",
+    "category": "toys",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "CA"
+  },
+  {
+    "id": "logo_0487",
+    "name": "Crimson Kids",
+    "category": "toys",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "CK"
+  },
+  {
+    "id": "logo_0488",
+    "name": "Berry Gear",
+    "category": "home",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "BG"
+  },
+  {
+    "id": "logo_0489",
+    "name": "Owl Street",
+    "category": "tech",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0490",
+    "name": "Berry Square",
+    "category": "food",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0491",
+    "name": "Peach Shop",
+    "category": "games",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_0492",
+    "name": "Cloud Sweets",
+    "category": "edu",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0493",
+    "name": "Dream Hub",
+    "category": "games",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "DH"
+  },
+  {
+    "id": "logo_0494",
+    "name": "Ocean Gear",
+    "category": "games",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "OG"
+  },
+  {
+    "id": "logo_0495",
+    "name": "Sunny Things",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0496",
+    "name": "Fairy Treats",
+    "category": "games",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "FT"
+  },
+  {
+    "id": "logo_0497",
+    "name": "Tulip Street",
+    "category": "sports",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TS"
+  },
+  {
+    "id": "logo_0498",
+    "name": "River Bag",
+    "category": "sports",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0499",
+    "name": "Ocean Play",
+    "category": "media",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "OP"
+  },
+  {
+    "id": "logo_0500",
+    "name": "Pearl Fun",
+    "category": "home",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PF"
+  },
+  {
+    "id": "logo_0501",
+    "name": "Rainbow Shop",
+    "category": "toys",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "RS"
+  },
+  {
+    "id": "logo_0502",
+    "name": "Panda Things",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "PT"
+  },
+  {
+    "id": "logo_0503",
+    "name": "Nova Shop",
+    "category": "outdoor",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "NS"
+  },
+  {
+    "id": "logo_0504",
+    "name": "Honey Square",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "HS"
+  },
+  {
+    "id": "logo_0505",
+    "name": "Star Crew",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0506",
+    "name": "Ocean Team",
+    "category": "fashion",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "OT"
+  },
+  {
+    "id": "logo_0507",
+    "name": "Mint Cove",
+    "category": "outdoor",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0508",
+    "name": "Jade Bites",
+    "category": "outdoor",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "JB"
+  },
+  {
+    "id": "logo_0509",
+    "name": "Spark Treats",
+    "category": "outdoor",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0510",
+    "name": "Crystal Treats",
+    "category": "food",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CT"
+  },
+  {
+    "id": "logo_0511",
+    "name": "Star Play",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0512",
+    "name": "Nova Lane",
+    "category": "tech",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "NL"
+  },
+  {
+    "id": "logo_0513",
+    "name": "Forest Quest",
+    "category": "games",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "FQ"
+  },
+  {
+    "id": "logo_0514",
+    "name": "Honey Games",
+    "category": "sports",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "HG"
+  },
+  {
+    "id": "logo_0515",
+    "name": "Honey Sweets",
+    "category": "fashion",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "HS"
+  },
+  {
+    "id": "logo_0516",
+    "name": "River Studio",
+    "category": "food",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "RS"
+  },
+  {
+    "id": "logo_0517",
+    "name": "Opal Den",
+    "category": "fashion",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "OD"
+  },
+  {
+    "id": "logo_0518",
+    "name": "Sunny Labs",
+    "category": "sports",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "SL"
+  },
+  {
+    "id": "logo_0519",
+    "name": "Aqua World",
+    "category": "fashion",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "AW"
+  },
+  {
+    "id": "logo_0520",
+    "name": "Lily Games",
+    "category": "media",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "LG"
+  },
+  {
+    "id": "logo_0521",
+    "name": "Lily Labs",
+    "category": "food",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "LL"
+  },
+  {
+    "id": "logo_0522",
+    "name": "Cloud Books",
+    "category": "tech",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0523",
+    "name": "Rose Co",
+    "category": "sports",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "RC"
+  },
+  {
+    "id": "logo_0524",
+    "name": "Coral Den",
+    "category": "tech",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CD"
+  },
+  {
+    "id": "logo_0525",
+    "name": "Sunny Fun",
+    "category": "sports",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "SF"
+  },
+  {
+    "id": "logo_0526",
+    "name": "Blush Co",
+    "category": "sports",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0527",
+    "name": "Ocean Treats",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "OT"
+  },
+  {
+    "id": "logo_0528",
+    "name": "Happy Lane",
+    "category": "media",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "HL"
+  },
+  {
+    "id": "logo_0529",
+    "name": "Jade Land",
+    "category": "edu",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "JL"
+  },
+  {
+    "id": "logo_0530",
+    "name": "Mint Zone",
+    "category": "media",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "MZ"
+  },
+  {
+    "id": "logo_0531",
+    "name": "Glow Zone",
+    "category": "sports",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "GZ"
+  },
+  {
+    "id": "logo_0532",
+    "name": "Blush Nest",
+    "category": "edu",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BN"
+  },
+  {
+    "id": "logo_0533",
+    "name": "Forest Park",
+    "category": "food",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "FP"
+  },
+  {
+    "id": "logo_0534",
+    "name": "Cosmic Co",
+    "category": "home",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0535",
+    "name": "Maple Box",
+    "category": "home",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0536",
+    "name": "Happy Fun",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "HF"
+  },
+  {
+    "id": "logo_0537",
+    "name": "Maple Works",
+    "category": "edu",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "MW"
+  },
+  {
+    "id": "logo_0538",
+    "name": "Dream Club",
+    "category": "fashion",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "DC"
+  },
+  {
+    "id": "logo_0539",
+    "name": "Cloud Learn",
+    "category": "sports",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0540",
+    "name": "Pearl Square",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_0541",
+    "name": "Magic Works",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "MW"
+  },
+  {
+    "id": "logo_0542",
+    "name": "River Zone",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "RZ"
+  },
+  {
+    "id": "logo_0543",
+    "name": "Nova Stuff",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "NS"
+  },
+  {
+    "id": "logo_0544",
+    "name": "Happy Kids",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "HK"
+  },
+  {
+    "id": "logo_0545",
+    "name": "Amber Square",
+    "category": "food",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0546",
+    "name": "Cosmic Goods",
+    "category": "edu",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0547",
+    "name": "Indigo Den",
+    "category": "toys",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "ID"
+  },
+  {
+    "id": "logo_0548",
+    "name": "Swan Avenue",
+    "category": "edu",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "SA"
+  },
+  {
+    "id": "logo_0549",
+    "name": "Bright Den",
+    "category": "food",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "BD"
+  },
+  {
+    "id": "logo_0550",
+    "name": "Silver Club",
+    "category": "games",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0551",
+    "name": "Rainbow Treats",
+    "category": "food",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "RT"
+  },
+  {
+    "id": "logo_0552",
+    "name": "Scarlet Fun",
+    "category": "outdoor",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "SF"
+  },
+  {
+    "id": "logo_0553",
+    "name": "Fairy Kids",
+    "category": "media",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "FK"
+  },
+  {
+    "id": "logo_0554",
+    "name": "Azure Quest",
+    "category": "outdoor",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "AQ"
+  },
+  {
+    "id": "logo_0555",
+    "name": "Star Box",
+    "category": "media",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0556",
+    "name": "Silver House",
+    "category": "tech",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0557",
+    "name": "Jade Goods",
+    "category": "fashion",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "JG"
+  },
+  {
+    "id": "logo_0558",
+    "name": "Dream Lane",
+    "category": "toys",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "DL"
+  },
+  {
+    "id": "logo_0559",
+    "name": "Crystal Quest",
+    "category": "edu",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "CQ"
+  },
+  {
+    "id": "logo_0560",
+    "name": "Jewel Gear",
+    "category": "games",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "JG"
+  },
+  {
+    "id": "logo_0561",
+    "name": "Pearl Kids",
+    "category": "home",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "PK"
+  },
+  {
+    "id": "logo_0562",
+    "name": "Kitten Cove",
+    "category": "edu",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "KC"
+  },
+  {
+    "id": "logo_0563",
+    "name": "Owl Point",
+    "category": "tech",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "OP"
+  },
+  {
+    "id": "logo_0564",
+    "name": "Silver Cafe",
+    "category": "fashion",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0565",
+    "name": "Owl Treats",
+    "category": "games",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "OT"
+  },
+  {
+    "id": "logo_0566",
+    "name": "Magic Cafe",
+    "category": "edu",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0567",
+    "name": "Golden Fun",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "GF"
+  },
+  {
+    "id": "logo_0568",
+    "name": "Lavender Box",
+    "category": "tech",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "LB"
+  },
+  {
+    "id": "logo_0569",
+    "name": "Glow Co",
+    "category": "edu",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "GC"
+  },
+  {
+    "id": "logo_0570",
+    "name": "Bunny Things",
+    "category": "food",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_0571",
+    "name": "Panda Nest",
+    "category": "games",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "PN"
+  },
+  {
+    "id": "logo_0572",
+    "name": "Daisy Games",
+    "category": "media",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "DG"
+  },
+  {
+    "id": "logo_0573",
+    "name": "Fox Home",
+    "category": "edu",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "FH"
+  },
+  {
+    "id": "logo_0574",
+    "name": "Coral Bites",
+    "category": "toys",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0575",
+    "name": "Teal Mart",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "TM"
+  },
+  {
+    "id": "logo_0576",
+    "name": "Maple Zone",
+    "category": "outdoor",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "MZ"
+  },
+  {
+    "id": "logo_0577",
+    "name": "Lily Craft",
+    "category": "food",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0578",
+    "name": "Panda World",
+    "category": "home",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "PW"
+  },
+  {
+    "id": "logo_0579",
+    "name": "Silver Street",
+    "category": "outdoor",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0580",
+    "name": "Teal Cove",
+    "category": "games",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "TC"
+  },
+  {
+    "id": "logo_0581",
+    "name": "Scarlet Square",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0582",
+    "name": "Lily Cove",
+    "category": "tech",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0583",
+    "name": "Crimson Point",
+    "category": "home",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0584",
+    "name": "River Craft",
+    "category": "fashion",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "RC"
+  },
+  {
+    "id": "logo_0585",
+    "name": "Aqua Street",
+    "category": "home",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0586",
+    "name": "Opal Craft",
+    "category": "fashion",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "OC"
+  },
+  {
+    "id": "logo_0587",
+    "name": "Kitten Shop",
+    "category": "fashion",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "KS"
+  },
+  {
+    "id": "logo_0588",
+    "name": "Magic Kids",
+    "category": "outdoor",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "MK"
+  },
+  {
+    "id": "logo_0589",
+    "name": "Pixel World",
+    "category": "tech",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "PW"
+  },
+  {
+    "id": "logo_0590",
+    "name": "Maple House",
+    "category": "tech",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "MH"
+  },
+  {
+    "id": "logo_0591",
+    "name": "Indigo Bag",
+    "category": "food",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "IB"
+  },
+  {
+    "id": "logo_0592",
+    "name": "Fairy Nest",
+    "category": "sports",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "FN"
+  },
+  {
+    "id": "logo_0593",
+    "name": "Rose Bay",
+    "category": "media",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0594",
+    "name": "Berry Bag",
+    "category": "media",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0595",
+    "name": "Cosmic Gear",
+    "category": "toys",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0596",
+    "name": "Teal Goods",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "TG"
+  },
+  {
+    "id": "logo_0597",
+    "name": "Bunny Labs",
+    "category": "sports",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0598",
+    "name": "Crystal House",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0599",
+    "name": "Rose Avenue",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "RA"
+  },
+  {
+    "id": "logo_0600",
+    "name": "Maple Place",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "MP"
+  },
+  {
+    "id": "logo_0601",
+    "name": "Forest Den",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "FD"
+  },
+  {
+    "id": "logo_0602",
+    "name": "Glow House",
+    "category": "sports",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "GH"
+  },
+  {
+    "id": "logo_0603",
+    "name": "Silver Sweets",
+    "category": "media",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0604",
+    "name": "Scarlet Park",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0605",
+    "name": "Star Things",
+    "category": "outdoor",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0606",
+    "name": "Glow Home",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "GH"
+  },
+  {
+    "id": "logo_0607",
+    "name": "Tulip Treats",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "TT"
+  },
+  {
+    "id": "logo_0608",
+    "name": "Pixel Bites",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_0609",
+    "name": "Star Bay",
+    "category": "tech",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0610",
+    "name": "Berry Play",
+    "category": "media",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "BP"
+  },
+  {
+    "id": "logo_0611",
+    "name": "Rainbow Bag",
+    "category": "home",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0612",
+    "name": "Rainbow Club",
+    "category": "media",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "RC"
+  },
+  {
+    "id": "logo_0613",
+    "name": "Forest Nest",
+    "category": "fashion",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "FN"
+  },
+  {
+    "id": "logo_0614",
+    "name": "Pixel Point",
+    "category": "toys",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "PP"
+  },
+  {
+    "id": "logo_0615",
+    "name": "Berry Crew",
+    "category": "edu",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0616",
+    "name": "Pearl Shop",
+    "category": "toys",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_0617",
+    "name": "Teal Works",
+    "category": "edu",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "TW"
+  },
+  {
+    "id": "logo_0618",
+    "name": "Daisy Works",
+    "category": "games",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "DW"
+  },
+  {
+    "id": "logo_0619",
+    "name": "Coral Craft",
+    "category": "tech",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0620",
+    "name": "Bunny Treats",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_0621",
+    "name": "Tulip Bag",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "TB"
+  },
+  {
+    "id": "logo_0622",
+    "name": "Azure Play",
+    "category": "sports",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0623",
+    "name": "Mint Stuff",
+    "category": "games",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0624",
+    "name": "Crimson Games",
+    "category": "food",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0625",
+    "name": "Aqua Park",
+    "category": "fashion",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0626",
+    "name": "Nova Gear",
+    "category": "toys",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "NG"
+  },
+  {
+    "id": "logo_0627",
+    "name": "Crystal Goods",
+    "category": "media",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0628",
+    "name": "Dream Games",
+    "category": "edu",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "DG"
+  },
+  {
+    "id": "logo_0629",
+    "name": "Cloud Gear",
+    "category": "edu",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0630",
+    "name": "Nova Books",
+    "category": "fashion",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "NB"
+  },
+  {
+    "id": "logo_0631",
+    "name": "Golden Stuff",
+    "category": "food",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "GS"
+  },
+  {
+    "id": "logo_0632",
+    "name": "Blush Goods",
+    "category": "toys",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "BG"
+  },
+  {
+    "id": "logo_0633",
+    "name": "Happy Avenue",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "HA"
+  },
+  {
+    "id": "logo_0634",
+    "name": "Silver Team",
+    "category": "food",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0635",
+    "name": "Owl Bites",
+    "category": "sports",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0636",
+    "name": "Spark Nest",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0637",
+    "name": "Nova Den",
+    "category": "sports",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "ND"
+  },
+  {
+    "id": "logo_0638",
+    "name": "Opal Bay",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0639",
+    "name": "Jewel Zone",
+    "category": "outdoor",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "JZ"
+  },
+  {
+    "id": "logo_0640",
+    "name": "Pearl Learn",
+    "category": "games",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0641",
+    "name": "Lavender Avenue",
+    "category": "home",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "LA"
+  },
+  {
+    "id": "logo_0642",
+    "name": "Panda Den",
+    "category": "games",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "PD"
+  },
+  {
+    "id": "logo_0643",
+    "name": "Forest Kids",
+    "category": "edu",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "FK"
+  },
+  {
+    "id": "logo_0644",
+    "name": "Pixel Learn",
+    "category": "home",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0645",
+    "name": "Ocean Bay",
+    "category": "games",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0646",
+    "name": "Jade Treats",
+    "category": "media",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "JT"
+  },
+  {
+    "id": "logo_0647",
+    "name": "Fox Kids",
+    "category": "tech",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "FK"
+  },
+  {
+    "id": "logo_0648",
+    "name": "Fox Bag",
+    "category": "sports",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0649",
+    "name": "Lavender Play",
+    "category": "sports",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "LP"
+  },
+  {
+    "id": "logo_0650",
+    "name": "Forest Stuff",
+    "category": "fashion",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "FS"
+  },
+  {
+    "id": "logo_0651",
+    "name": "Swan Box",
+    "category": "food",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0652",
+    "name": "Ocean Nest",
+    "category": "home",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "ON"
+  },
+  {
+    "id": "logo_0653",
+    "name": "Azure Point",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0654",
+    "name": "Kitten Works",
+    "category": "food",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "KW"
+  },
+  {
+    "id": "logo_0655",
+    "name": "Meadow Kit",
+    "category": "media",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "MK"
+  },
+  {
+    "id": "logo_0656",
+    "name": "Azure Craft",
+    "category": "fashion",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0657",
+    "name": "Silver Gear",
+    "category": "sports",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "SG"
+  },
+  {
+    "id": "logo_0658",
+    "name": "Bunny Lane",
+    "category": "outdoor",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0659",
+    "name": "Crimson Lane",
+    "category": "sports",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0660",
+    "name": "Happy Books",
+    "category": "home",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "HB"
+  },
+  {
+    "id": "logo_0661",
+    "name": "Forest Fun",
+    "category": "fashion",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "FF"
+  },
+  {
+    "id": "logo_0662",
+    "name": "Maple Hub",
+    "category": "edu",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "MH"
+  },
+  {
+    "id": "logo_0663",
+    "name": "Rainbow Hub",
+    "category": "outdoor",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "RH"
+  },
+  {
+    "id": "logo_0664",
+    "name": "Teal Books",
+    "category": "tech",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "TB"
+  },
+  {
+    "id": "logo_0665",
+    "name": "Daisy Bag",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "DB"
+  },
+  {
+    "id": "logo_0666",
+    "name": "Forest Gear",
+    "category": "outdoor",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "FG"
+  },
+  {
+    "id": "logo_0667",
+    "name": "Amber Quest",
+    "category": "food",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "AQ"
+  },
+  {
+    "id": "logo_0668",
+    "name": "Daisy Quest",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "DQ"
+  },
+  {
+    "id": "logo_0669",
+    "name": "Bright Zone",
+    "category": "fashion",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "BZ"
+  },
+  {
+    "id": "logo_0670",
+    "name": "Spark Games",
+    "category": "outdoor",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "SG"
+  },
+  {
+    "id": "logo_0671",
+    "name": "Star Learn",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "SL"
+  },
+  {
+    "id": "logo_0672",
+    "name": "Berry Lane",
+    "category": "fashion",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0673",
+    "name": "Azure World",
+    "category": "home",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "AW"
+  },
+  {
+    "id": "logo_0674",
+    "name": "Nova Labs",
+    "category": "games",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "NL"
+  },
+  {
+    "id": "logo_0675",
+    "name": "Meadow Point",
+    "category": "home",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "MP"
+  },
+  {
+    "id": "logo_0676",
+    "name": "Kitten Club",
+    "category": "tech",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "KC"
+  },
+  {
+    "id": "logo_0677",
+    "name": "Bunny Hub",
+    "category": "food",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "BH"
+  },
+  {
+    "id": "logo_0678",
+    "name": "Dream Place",
+    "category": "food",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "DP"
+  },
+  {
+    "id": "logo_0679",
+    "name": "Tulip Bits",
+    "category": "toys",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "TB"
+  },
+  {
+    "id": "logo_0680",
+    "name": "Coral Land",
+    "category": "games",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0681",
+    "name": "Crystal Cafe",
+    "category": "edu",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0682",
+    "name": "Luna Lane",
+    "category": "media",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "LL"
+  },
+  {
+    "id": "logo_0683",
+    "name": "Amber Stuff",
+    "category": "games",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0684",
+    "name": "Maple Street",
+    "category": "media",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0685",
+    "name": "Crystal Gear",
+    "category": "media",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0686",
+    "name": "Jade Studio",
+    "category": "games",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "JS"
+  },
+  {
+    "id": "logo_0687",
+    "name": "Crimson Mart",
+    "category": "edu",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "CM"
+  },
+  {
+    "id": "logo_0688",
+    "name": "Opal Bag",
+    "category": "fashion",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0689",
+    "name": "Mint Craft",
+    "category": "tech",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0690",
+    "name": "Lily Shop",
+    "category": "tech",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "LS"
+  },
+  {
+    "id": "logo_0691",
+    "name": "Kitten Books",
+    "category": "games",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "KB"
+  },
+  {
+    "id": "logo_0692",
+    "name": "Bunny Quest",
+    "category": "toys",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BQ"
+  },
+  {
+    "id": "logo_0693",
+    "name": "Maple Quest",
+    "category": "fashion",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "MQ"
+  },
+  {
+    "id": "logo_0694",
+    "name": "Azure Bay",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "AB"
+  },
+  {
+    "id": "logo_0695",
+    "name": "Golden Kit",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "GK"
+  },
+  {
+    "id": "logo_0696",
+    "name": "Blush Bits",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0697",
+    "name": "Silver Box",
+    "category": "media",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0698",
+    "name": "Luna Avenue",
+    "category": "edu",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "LA"
+  },
+  {
+    "id": "logo_0699",
+    "name": "Pearl Land",
+    "category": "fashion",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0700",
+    "name": "Coral Shop",
+    "category": "toys",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0701",
+    "name": "Mint Fun",
+    "category": "games",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "MF"
+  },
+  {
+    "id": "logo_0702",
+    "name": "Crimson Goods",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CG"
+  },
+  {
+    "id": "logo_0703",
+    "name": "Kitten Hub",
+    "category": "home",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "KH"
+  },
+  {
+    "id": "logo_0704",
+    "name": "Azure Fun",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "AF"
+  },
+  {
+    "id": "logo_0705",
+    "name": "Forest Square",
+    "category": "outdoor",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "FS"
+  },
+  {
+    "id": "logo_0706",
+    "name": "Fox Cove",
+    "category": "food",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "FC"
+  },
+  {
+    "id": "logo_0707",
+    "name": "Amber Co",
+    "category": "media",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0708",
+    "name": "Amber Play",
+    "category": "toys",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0709",
+    "name": "Pixel Kit",
+    "category": "games",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "PK"
+  },
+  {
+    "id": "logo_0710",
+    "name": "Violet Works",
+    "category": "fashion",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "VW"
+  },
+  {
+    "id": "logo_0711",
+    "name": "Tulip Co",
+    "category": "tech",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "TC"
+  },
+  {
+    "id": "logo_0712",
+    "name": "Bunny Street",
+    "category": "home",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0713",
+    "name": "Forest Zone",
+    "category": "games",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "FZ"
+  },
+  {
+    "id": "logo_0714",
+    "name": "Jewel Bits",
+    "category": "home",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "JB"
+  },
+  {
+    "id": "logo_0715",
+    "name": "Happy Nest",
+    "category": "sports",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "HN"
+  },
+  {
+    "id": "logo_0716",
+    "name": "Nova Park",
+    "category": "sports",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "NP"
+  },
+  {
+    "id": "logo_0717",
+    "name": "Fairy Books",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0718",
+    "name": "Meadow Treats",
+    "category": "media",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "MT"
+  },
+  {
+    "id": "logo_0719",
+    "name": "Teal Lane",
+    "category": "toys",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "TL"
+  },
+  {
+    "id": "logo_0720",
+    "name": "Panda Cafe",
+    "category": "sports",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_0721",
+    "name": "River Kids",
+    "category": "food",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "RK"
+  },
+  {
+    "id": "logo_0722",
+    "name": "Aqua Home",
+    "category": "outdoor",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "AH"
+  },
+  {
+    "id": "logo_0723",
+    "name": "Fairy Studio",
+    "category": "edu",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "FS"
+  },
+  {
+    "id": "logo_0724",
+    "name": "Swan Team",
+    "category": "games",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0725",
+    "name": "Teal Place",
+    "category": "home",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "TP"
+  },
+  {
+    "id": "logo_0726",
+    "name": "Honey Learn",
+    "category": "outdoor",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "HL"
+  },
+  {
+    "id": "logo_0727",
+    "name": "Star Quest",
+    "category": "home",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "SQ"
+  },
+  {
+    "id": "logo_0728",
+    "name": "Azure Place",
+    "category": "food",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0729",
+    "name": "Glow Bits",
+    "category": "games",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "GB"
+  },
+  {
+    "id": "logo_0730",
+    "name": "Lavender Craft",
+    "category": "tech",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0731",
+    "name": "Crystal Lane",
+    "category": "toys",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0732",
+    "name": "Lily Nest",
+    "category": "food",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "LN"
+  },
+  {
+    "id": "logo_0733",
+    "name": "Panda Hub",
+    "category": "tech",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "PH"
+  },
+  {
+    "id": "logo_0734",
+    "name": "Fox Games",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "FG"
+  },
+  {
+    "id": "logo_0735",
+    "name": "Owl Games",
+    "category": "fashion",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "OG"
+  },
+  {
+    "id": "logo_0736",
+    "name": "Fairy Point",
+    "category": "home",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "FP"
+  },
+  {
+    "id": "logo_0737",
+    "name": "Lily Land",
+    "category": "media",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "LL"
+  },
+  {
+    "id": "logo_0738",
+    "name": "Daisy Stuff",
+    "category": "outdoor",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "DS"
+  },
+  {
+    "id": "logo_0739",
+    "name": "Crimson World",
+    "category": "food",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "CW"
+  },
+  {
+    "id": "logo_0740",
+    "name": "Magic Square",
+    "category": "fashion",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0741",
+    "name": "Spark Quest",
+    "category": "fashion",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "SQ"
+  },
+  {
+    "id": "logo_0742",
+    "name": "Violet Gear",
+    "category": "home",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "VG"
+  },
+  {
+    "id": "logo_0743",
+    "name": "Coral Cove",
+    "category": "outdoor",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0744",
+    "name": "Bunny Crew",
+    "category": "sports",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0745",
+    "name": "Lily Avenue",
+    "category": "media",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "LA"
+  },
+  {
+    "id": "logo_0746",
+    "name": "Panda Kids",
+    "category": "edu",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "PK"
+  },
+  {
+    "id": "logo_0747",
+    "name": "Tulip House",
+    "category": "edu",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "TH"
+  },
+  {
+    "id": "logo_0748",
+    "name": "Aqua Nest",
+    "category": "toys",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AN"
+  },
+  {
+    "id": "logo_0749",
+    "name": "Rainbow Point",
+    "category": "media",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "RP"
+  },
+  {
+    "id": "logo_0750",
+    "name": "Cosmic Treats",
+    "category": "tech",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CT"
+  },
+  {
+    "id": "logo_0751",
+    "name": "Fox Co",
+    "category": "tech",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "FC"
+  },
+  {
+    "id": "logo_0752",
+    "name": "Owl Gear",
+    "category": "sports",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "OG"
+  },
+  {
+    "id": "logo_0753",
+    "name": "Nova Cove",
+    "category": "food",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "NC"
+  },
+  {
+    "id": "logo_0754",
+    "name": "Swan Bay",
+    "category": "toys",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0755",
+    "name": "Scarlet Land",
+    "category": "media",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SL"
+  },
+  {
+    "id": "logo_0756",
+    "name": "Cloud Point",
+    "category": "fashion",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0757",
+    "name": "Magic Things",
+    "category": "media",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "MT"
+  },
+  {
+    "id": "logo_0758",
+    "name": "Pearl Cafe",
+    "category": "sports",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_0759",
+    "name": "Cosmic Kids",
+    "category": "home",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "CK"
+  },
+  {
+    "id": "logo_0760",
+    "name": "Jade Shop",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "JS"
+  },
+  {
+    "id": "logo_0761",
+    "name": "Opal Sweets",
+    "category": "fashion",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0762",
+    "name": "Maple Cafe",
+    "category": "media",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0763",
+    "name": "Indigo Mart",
+    "category": "home",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "IM"
+  },
+  {
+    "id": "logo_0764",
+    "name": "Mint Books",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0765",
+    "name": "Rainbow Studio",
+    "category": "fashion",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "RS"
+  },
+  {
+    "id": "logo_0766",
+    "name": "Happy Team",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "HT"
+  },
+  {
+    "id": "logo_0767",
+    "name": "Swan Nest",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0768",
+    "name": "Golden Zone",
+    "category": "tech",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "GZ"
+  },
+  {
+    "id": "logo_0769",
+    "name": "Peach Cafe",
+    "category": "games",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_0770",
+    "name": "Cosmic Things",
+    "category": "edu",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "CT"
+  },
+  {
+    "id": "logo_0771",
+    "name": "Fox Gear",
+    "category": "tech",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "FG"
+  },
+  {
+    "id": "logo_0772",
+    "name": "Maple Bay",
+    "category": "fashion",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0773",
+    "name": "Panda Play",
+    "category": "toys",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "PP"
+  },
+  {
+    "id": "logo_0774",
+    "name": "Lavender Bay",
+    "category": "fashion",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "LB"
+  },
+  {
+    "id": "logo_0775",
+    "name": "Mint Shop",
+    "category": "home",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_0776",
+    "name": "Happy Gear",
+    "category": "fashion",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "HG"
+  },
+  {
+    "id": "logo_0777",
+    "name": "Panda Fun",
+    "category": "edu",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "PF"
+  },
+  {
+    "id": "logo_0778",
+    "name": "Cosmic Point",
+    "category": "food",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0779",
+    "name": "Ocean House",
+    "category": "games",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "OH"
+  },
+  {
+    "id": "logo_0780",
+    "name": "Happy Goods",
+    "category": "fashion",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "HG"
+  },
+  {
+    "id": "logo_0781",
+    "name": "Glow Treats",
+    "category": "media",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "GT"
+  },
+  {
+    "id": "logo_0782",
+    "name": "Forest Labs",
+    "category": "games",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "FL"
+  },
+  {
+    "id": "logo_0783",
+    "name": "Golden Studio",
+    "category": "games",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "GS"
+  },
+  {
+    "id": "logo_0784",
+    "name": "Crimson Place",
+    "category": "fashion",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0785",
+    "name": "Aqua Kit",
+    "category": "games",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AK"
+  },
+  {
+    "id": "logo_0786",
+    "name": "Lavender Crew",
+    "category": "edu",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0787",
+    "name": "Opal Box",
+    "category": "games",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "OB"
+  },
+  {
+    "id": "logo_0788",
+    "name": "River Sweets",
+    "category": "tech",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "RS"
+  },
+  {
+    "id": "logo_0789",
+    "name": "Opal Mart",
+    "category": "toys",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "OM"
+  },
+  {
+    "id": "logo_0790",
+    "name": "Crystal Cove",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0791",
+    "name": "Violet Team",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "VT"
+  },
+  {
+    "id": "logo_0792",
+    "name": "Pixel Quest",
+    "category": "sports",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "PQ"
+  },
+  {
+    "id": "logo_0793",
+    "name": "Crimson Nest",
+    "category": "tech",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "CN"
+  },
+  {
+    "id": "logo_0794",
+    "name": "Daisy World",
+    "category": "outdoor",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "DW"
+  },
+  {
+    "id": "logo_0795",
+    "name": "Bright Street",
+    "category": "outdoor",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0796",
+    "name": "River Point",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "RP"
+  },
+  {
+    "id": "logo_0797",
+    "name": "Crimson Club",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0798",
+    "name": "Panda Shop",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_0799",
+    "name": "Teal Kit",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "TK"
+  },
+  {
+    "id": "logo_0800",
+    "name": "Bright Cafe",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0801",
+    "name": "Spark Play",
+    "category": "outdoor",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0802",
+    "name": "Luna Bay",
+    "category": "sports",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "LB"
+  },
+  {
+    "id": "logo_0803",
+    "name": "Golden Sweets",
+    "category": "fashion",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "GS"
+  },
+  {
+    "id": "logo_0804",
+    "name": "Violet House",
+    "category": "sports",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "VH"
+  },
+  {
+    "id": "logo_0805",
+    "name": "Nova Sweets",
+    "category": "edu",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "NS"
+  },
+  {
+    "id": "logo_0806",
+    "name": "Bunny Works",
+    "category": "games",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "BW"
+  },
+  {
+    "id": "logo_0807",
+    "name": "Lily Kids",
+    "category": "games",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "LK"
+  },
+  {
+    "id": "logo_0808",
+    "name": "Maple Bites",
+    "category": "food",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0809",
+    "name": "Pearl Nest",
+    "category": "food",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "PN"
+  },
+  {
+    "id": "logo_0810",
+    "name": "Star Co",
+    "category": "toys",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0811",
+    "name": "Crystal Place",
+    "category": "food",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0812",
+    "name": "Nova Craft",
+    "category": "outdoor",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "NC"
+  },
+  {
+    "id": "logo_0813",
+    "name": "Star House",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0814",
+    "name": "Bright Treats",
+    "category": "outdoor",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_0815",
+    "name": "Fairy Gear",
+    "category": "tech",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "FG"
+  },
+  {
+    "id": "logo_0816",
+    "name": "Fairy Bites",
+    "category": "food",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0817",
+    "name": "Fox Things",
+    "category": "media",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "FT"
+  },
+  {
+    "id": "logo_0818",
+    "name": "Forest Co",
+    "category": "sports",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "FC"
+  },
+  {
+    "id": "logo_0819",
+    "name": "Honey Cove",
+    "category": "home",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "HC"
+  },
+  {
+    "id": "logo_0820",
+    "name": "Bright Avenue",
+    "category": "sports",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BA"
+  },
+  {
+    "id": "logo_0821",
+    "name": "Forest Box",
+    "category": "food",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0822",
+    "name": "Silver Bag",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0823",
+    "name": "Glow Studio",
+    "category": "sports",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "GS"
+  },
+  {
+    "id": "logo_0824",
+    "name": "Ocean World",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "OW"
+  },
+  {
+    "id": "logo_0825",
+    "name": "Honey Shop",
+    "category": "outdoor",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "HS"
+  },
+  {
+    "id": "logo_0826",
+    "name": "Honey Gear",
+    "category": "edu",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "HG"
+  },
+  {
+    "id": "logo_0827",
+    "name": "Maple Club",
+    "category": "tech",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0828",
+    "name": "Blush Stuff",
+    "category": "toys",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0829",
+    "name": "Forest Land",
+    "category": "tech",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "FL"
+  },
+  {
+    "id": "logo_0830",
+    "name": "Rose Play",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "RP"
+  },
+  {
+    "id": "logo_0831",
+    "name": "Luna Treats",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "LT"
+  },
+  {
+    "id": "logo_0832",
+    "name": "Star Labs",
+    "category": "sports",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "SL"
+  },
+  {
+    "id": "logo_0833",
+    "name": "Blush Craft",
+    "category": "games",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0834",
+    "name": "Rainbow Works",
+    "category": "tech",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "RW"
+  },
+  {
+    "id": "logo_0835",
+    "name": "Star Nest",
+    "category": "outdoor",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0836",
+    "name": "Luna Shop",
+    "category": "home",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "LS"
+  },
+  {
+    "id": "logo_0837",
+    "name": "Kitten Team",
+    "category": "outdoor",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "KT"
+  },
+  {
+    "id": "logo_0838",
+    "name": "Violet Mart",
+    "category": "home",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "VM"
+  },
+  {
+    "id": "logo_0839",
+    "name": "Owl Kit",
+    "category": "games",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "OK"
+  },
+  {
+    "id": "logo_0840",
+    "name": "Swan Fun",
+    "category": "home",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "SF"
+  },
+  {
+    "id": "logo_0841",
+    "name": "Pearl Works",
+    "category": "toys",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "PW"
+  },
+  {
+    "id": "logo_0842",
+    "name": "Bunny Home",
+    "category": "media",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "BH"
+  },
+  {
+    "id": "logo_0843",
+    "name": "Golden Mart",
+    "category": "home",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "GM"
+  },
+  {
+    "id": "logo_0844",
+    "name": "Indigo Cove",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "IC"
+  },
+  {
+    "id": "logo_0845",
+    "name": "Pixel Kids",
+    "category": "games",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "PK"
+  },
+  {
+    "id": "logo_0846",
+    "name": "Jade Bits",
+    "category": "games",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "JB"
+  },
+  {
+    "id": "logo_0847",
+    "name": "Rainbow House",
+    "category": "games",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "RH"
+  },
+  {
+    "id": "logo_0848",
+    "name": "Swan Quest",
+    "category": "home",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "SQ"
+  },
+  {
+    "id": "logo_0849",
+    "name": "Owl Stuff",
+    "category": "media",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0850",
+    "name": "Luna Bites",
+    "category": "outdoor",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "LB"
+  },
+  {
+    "id": "logo_0851",
+    "name": "Scarlet Bag",
+    "category": "media",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0852",
+    "name": "Kitten Kit",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "KK"
+  },
+  {
+    "id": "logo_0853",
+    "name": "Magic Bay",
+    "category": "media",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0854",
+    "name": "Fairy Mart",
+    "category": "sports",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "FM"
+  },
+  {
+    "id": "logo_0855",
+    "name": "Jewel Kids",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "JK"
+  },
+  {
+    "id": "logo_0856",
+    "name": "Bright Land",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0857",
+    "name": "Cloud Cafe",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0858",
+    "name": "Pixel Den",
+    "category": "food",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "PD"
+  },
+  {
+    "id": "logo_0859",
+    "name": "Crimson Team",
+    "category": "tech",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "CT"
+  },
+  {
+    "id": "logo_0860",
+    "name": "Lily Studio",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "LS"
+  },
+  {
+    "id": "logo_0861",
+    "name": "Lily Lane",
+    "category": "sports",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "LL"
+  },
+  {
+    "id": "logo_0862",
+    "name": "Silver Hub",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0863",
+    "name": "Happy Treats",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "HT"
+  },
+  {
+    "id": "logo_0864",
+    "name": "Scarlet Studio",
+    "category": "fashion",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0865",
+    "name": "Amber Fun",
+    "category": "sports",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "AF"
+  },
+  {
+    "id": "logo_0866",
+    "name": "Nova Goods",
+    "category": "outdoor",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "NG"
+  },
+  {
+    "id": "logo_0867",
+    "name": "Honey Land",
+    "category": "home",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "HL"
+  },
+  {
+    "id": "logo_0868",
+    "name": "Bright Hub",
+    "category": "fashion",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "BH"
+  },
+  {
+    "id": "logo_0869",
+    "name": "Tulip Kit",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "TK"
+  },
+  {
+    "id": "logo_0870",
+    "name": "Lily Things",
+    "category": "games",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "LT"
+  },
+  {
+    "id": "logo_0871",
+    "name": "Golden Bites",
+    "category": "outdoor",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "GB"
+  },
+  {
+    "id": "logo_0872",
+    "name": "Glow Stuff",
+    "category": "fashion",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "GS"
+  },
+  {
+    "id": "logo_0873",
+    "name": "Forest Books",
+    "category": "fashion",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0874",
+    "name": "Magic Crew",
+    "category": "toys",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_0875",
+    "name": "Peach Land",
+    "category": "games",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PL"
+  },
+  {
+    "id": "logo_0876",
+    "name": "Silver Home",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_0877",
+    "name": "Crimson Street",
+    "category": "edu",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0878",
+    "name": "Cosmic Nest",
+    "category": "home",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CN"
+  },
+  {
+    "id": "logo_0879",
+    "name": "Magic Park",
+    "category": "sports",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "MP"
+  },
+  {
+    "id": "logo_0880",
+    "name": "Crystal Kids",
+    "category": "games",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CK"
+  },
+  {
+    "id": "logo_0881",
+    "name": "Amber Cafe",
+    "category": "toys",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0882",
+    "name": "Coral Park",
+    "category": "games",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0883",
+    "name": "Berry Sweets",
+    "category": "food",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0884",
+    "name": "Forest Cove",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "FC"
+  },
+  {
+    "id": "logo_0885",
+    "name": "Fox Stuff",
+    "category": "home",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "FS"
+  },
+  {
+    "id": "logo_0886",
+    "name": "Fairy Learn",
+    "category": "edu",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "FL"
+  },
+  {
+    "id": "logo_0887",
+    "name": "Teal Square",
+    "category": "food",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "TS"
+  },
+  {
+    "id": "logo_0888",
+    "name": "Violet Place",
+    "category": "outdoor",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "VP"
+  },
+  {
+    "id": "logo_0889",
+    "name": "Silver Fun",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "SF"
+  },
+  {
+    "id": "logo_0890",
+    "name": "Maple Home",
+    "category": "games",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "MH"
+  },
+  {
+    "id": "logo_0891",
+    "name": "Berry Labs",
+    "category": "edu",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0892",
+    "name": "Crystal Bag",
+    "category": "tech",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0893",
+    "name": "Teal Play",
+    "category": "fashion",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "TP"
+  },
+  {
+    "id": "logo_0894",
+    "name": "Spark Place",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_0895",
+    "name": "Peach World",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "PW"
+  },
+  {
+    "id": "logo_0896",
+    "name": "Rose Games",
+    "category": "edu",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "RG"
+  },
+  {
+    "id": "logo_0897",
+    "name": "Owl Lane",
+    "category": "sports",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "OL"
+  },
+  {
+    "id": "logo_0898",
+    "name": "Cloud Home",
+    "category": "toys",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "CH"
+  },
+  {
+    "id": "logo_0899",
+    "name": "Jewel Works",
+    "category": "home",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "JW"
+  },
+  {
+    "id": "logo_0900",
+    "name": "Cloud Kids",
+    "category": "games",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "CK"
+  },
+  {
+    "id": "logo_0901",
+    "name": "Jewel Goods",
+    "category": "media",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "JG"
+  },
+  {
+    "id": "logo_0902",
+    "name": "Indigo Bits",
+    "category": "media",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "IB"
+  },
+  {
+    "id": "logo_0903",
+    "name": "Meadow Hub",
+    "category": "media",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "MH"
+  },
+  {
+    "id": "logo_0904",
+    "name": "Glow Kids",
+    "category": "tech",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "GK"
+  },
+  {
+    "id": "logo_0905",
+    "name": "Lavender Things",
+    "category": "home",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "LT"
+  },
+  {
+    "id": "logo_0906",
+    "name": "Azure Team",
+    "category": "food",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "AT"
+  },
+  {
+    "id": "logo_0907",
+    "name": "Jewel Mart",
+    "category": "edu",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "JM"
+  },
+  {
+    "id": "logo_0908",
+    "name": "Dream Street",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "DS"
+  },
+  {
+    "id": "logo_0909",
+    "name": "Dream Fun",
+    "category": "sports",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "DF"
+  },
+  {
+    "id": "logo_0910",
+    "name": "Cloud Square",
+    "category": "food",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0911",
+    "name": "Swan Square",
+    "category": "edu",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0912",
+    "name": "Aqua Crew",
+    "category": "sports",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0913",
+    "name": "Scarlet Bites",
+    "category": "tech",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_0914",
+    "name": "Ocean Mart",
+    "category": "tech",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "OM"
+  },
+  {
+    "id": "logo_0915",
+    "name": "River Box",
+    "category": "tech",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0916",
+    "name": "Amber Land",
+    "category": "food",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "AL"
+  },
+  {
+    "id": "logo_0917",
+    "name": "Peach Bits",
+    "category": "home",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_0918",
+    "name": "Panda Goods",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "PG"
+  },
+  {
+    "id": "logo_0919",
+    "name": "Kitten Sweets",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "KS"
+  },
+  {
+    "id": "logo_0920",
+    "name": "Pearl Bits",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_0921",
+    "name": "Rainbow Bits",
+    "category": "sports",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_0922",
+    "name": "Kitten Bits",
+    "category": "fashion",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "KB"
+  },
+  {
+    "id": "logo_0923",
+    "name": "Blush Learn",
+    "category": "games",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_0924",
+    "name": "Owl Shop",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0925",
+    "name": "Panda Cove",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_0926",
+    "name": "Berry Team",
+    "category": "fashion",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_0927",
+    "name": "Cloud Bites",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0928",
+    "name": "Jade Stuff",
+    "category": "outdoor",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "JS"
+  },
+  {
+    "id": "logo_0929",
+    "name": "Cosmic Bay",
+    "category": "games",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0930",
+    "name": "Lily Co",
+    "category": "home",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "LC"
+  },
+  {
+    "id": "logo_0931",
+    "name": "Lavender Goods",
+    "category": "edu",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "LG"
+  },
+  {
+    "id": "logo_0932",
+    "name": "Rainbow Stuff",
+    "category": "home",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "RS"
+  },
+  {
+    "id": "logo_0933",
+    "name": "Owl Land",
+    "category": "toys",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "OL"
+  },
+  {
+    "id": "logo_0934",
+    "name": "Kitten Mart",
+    "category": "sports",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "KM"
+  },
+  {
+    "id": "logo_0935",
+    "name": "Indigo Cafe",
+    "category": "outdoor",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "IC"
+  },
+  {
+    "id": "logo_0936",
+    "name": "Pearl Zone",
+    "category": "toys",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "PZ"
+  },
+  {
+    "id": "logo_0937",
+    "name": "Ocean Games",
+    "category": "home",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "OG"
+  },
+  {
+    "id": "logo_0938",
+    "name": "Swan Things",
+    "category": "tech",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0939",
+    "name": "Bright Team",
+    "category": "fashion",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_0940",
+    "name": "Aqua Club",
+    "category": "games",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AC"
+  },
+  {
+    "id": "logo_0941",
+    "name": "Berry Bits",
+    "category": "sports",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_0942",
+    "name": "Golden House",
+    "category": "fashion",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "GH"
+  },
+  {
+    "id": "logo_0943",
+    "name": "River Treats",
+    "category": "games",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "RT"
+  },
+  {
+    "id": "logo_0944",
+    "name": "Coral Club",
+    "category": "food",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_0945",
+    "name": "Violet Treats",
+    "category": "tech",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "VT"
+  },
+  {
+    "id": "logo_0946",
+    "name": "Pearl Books",
+    "category": "media",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_0947",
+    "name": "Star Stuff",
+    "category": "food",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_0948",
+    "name": "Cosmic Bites",
+    "category": "sports",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_0949",
+    "name": "Swan Cafe",
+    "category": "media",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_0950",
+    "name": "Owl Team",
+    "category": "toys",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "OT"
+  },
+  {
+    "id": "logo_0951",
+    "name": "Bright Fun",
+    "category": "tech",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "BF"
+  },
+  {
+    "id": "logo_0952",
+    "name": "Aqua Place",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "AP"
+  },
+  {
+    "id": "logo_0953",
+    "name": "Meadow Mart",
+    "category": "outdoor",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "MM"
+  },
+  {
+    "id": "logo_0954",
+    "name": "Aqua Avenue",
+    "category": "outdoor",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "AA"
+  },
+  {
+    "id": "logo_0955",
+    "name": "Cosmic Land",
+    "category": "tech",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "CL"
+  },
+  {
+    "id": "logo_0956",
+    "name": "Peach Books",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_0957",
+    "name": "Lavender Park",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "LP"
+  },
+  {
+    "id": "logo_0958",
+    "name": "Sunny Nest",
+    "category": "sports",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "SN"
+  },
+  {
+    "id": "logo_0959",
+    "name": "Golden Craft",
+    "category": "home",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "GC"
+  },
+  {
+    "id": "logo_0960",
+    "name": "Jade Quest",
+    "category": "home",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "JQ"
+  },
+  {
+    "id": "logo_0961",
+    "name": "Maple Avenue",
+    "category": "edu",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_0962",
+    "name": "Crystal Point",
+    "category": "edu",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_0963",
+    "name": "Bright Sweets",
+    "category": "games",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_0964",
+    "name": "Kitten Bay",
+    "category": "fashion",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "KB"
+  },
+  {
+    "id": "logo_0965",
+    "name": "Aqua House",
+    "category": "outdoor",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "AH"
+  },
+  {
+    "id": "logo_0966",
+    "name": "Mint Box",
+    "category": "games",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0967",
+    "name": "Bunny Team",
+    "category": "outdoor",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_0968",
+    "name": "Nova Games",
+    "category": "outdoor",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "NG"
+  },
+  {
+    "id": "logo_0969",
+    "name": "Pixel Park",
+    "category": "fashion",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "PP"
+  },
+  {
+    "id": "logo_0970",
+    "name": "Kitten Square",
+    "category": "tech",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "KS"
+  },
+  {
+    "id": "logo_0971",
+    "name": "Jewel Cafe",
+    "category": "edu",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "JC"
+  },
+  {
+    "id": "logo_0972",
+    "name": "Kitten Crew",
+    "category": "toys",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "KC"
+  },
+  {
+    "id": "logo_0973",
+    "name": "Dream Square",
+    "category": "sports",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "DS"
+  },
+  {
+    "id": "logo_0974",
+    "name": "Pixel Team",
+    "category": "edu",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "PT"
+  },
+  {
+    "id": "logo_0975",
+    "name": "Pearl Club",
+    "category": "tech",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_0976",
+    "name": "Teal Games",
+    "category": "home",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "TG"
+  },
+  {
+    "id": "logo_0977",
+    "name": "Kitten Things",
+    "category": "toys",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "KT"
+  },
+  {
+    "id": "logo_0978",
+    "name": "Pixel Works",
+    "category": "fashion",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "PW"
+  },
+  {
+    "id": "logo_0979",
+    "name": "Lily Stuff",
+    "category": "outdoor",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "LS"
+  },
+  {
+    "id": "logo_0980",
+    "name": "Jewel Hub",
+    "category": "fashion",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "JH"
+  },
+  {
+    "id": "logo_0981",
+    "name": "Ocean Fun",
+    "category": "food",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "OF"
+  },
+  {
+    "id": "logo_0982",
+    "name": "Fairy Bits",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_0983",
+    "name": "Luna Place",
+    "category": "games",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "LP"
+  },
+  {
+    "id": "logo_0984",
+    "name": "Rose Works",
+    "category": "outdoor",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "RW"
+  },
+  {
+    "id": "logo_0985",
+    "name": "Tulip Craft",
+    "category": "tech",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "TC"
+  },
+  {
+    "id": "logo_0986",
+    "name": "Meadow Den",
+    "category": "toys",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "MD"
+  },
+  {
+    "id": "logo_0987",
+    "name": "Jade Crew",
+    "category": "edu",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "JC"
+  },
+  {
+    "id": "logo_0988",
+    "name": "Tulip Nest",
+    "category": "tech",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "TN"
+  },
+  {
+    "id": "logo_0989",
+    "name": "Silver Treats",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_0990",
+    "name": "Cloud Street",
+    "category": "outdoor",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "CS"
+  },
+  {
+    "id": "logo_0991",
+    "name": "Owl Square",
+    "category": "outdoor",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_0992",
+    "name": "Bunny Co",
+    "category": "media",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_0993",
+    "name": "Bright Play",
+    "category": "toys",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "BP"
+  },
+  {
+    "id": "logo_0994",
+    "name": "Happy Shop",
+    "category": "sports",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "HS"
+  },
+  {
+    "id": "logo_0995",
+    "name": "Aqua Gear",
+    "category": "sports",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "AG"
+  },
+  {
+    "id": "logo_0996",
+    "name": "Magic Bites",
+    "category": "tech",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_0997",
+    "name": "Aqua Sweets",
+    "category": "home",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_0998",
+    "name": "Opal Zone",
+    "category": "tech",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "OZ"
+  },
+  {
+    "id": "logo_0999",
+    "name": "Aqua Bay",
+    "category": "toys",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "AB"
+  },
+  {
+    "id": "logo_1000",
+    "name": "Meadow Box",
+    "category": "toys",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_1001",
+    "name": "Blush Box",
+    "category": "toys",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_1002",
+    "name": "Rainbow Fun",
+    "category": "outdoor",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "RF"
+  },
+  {
+    "id": "logo_1003",
+    "name": "Dream Avenue",
+    "category": "home",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "DA"
+  },
+  {
+    "id": "logo_1004",
+    "name": "Teal Bites",
+    "category": "edu",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "TB"
+  },
+  {
+    "id": "logo_1005",
+    "name": "Meadow Crew",
+    "category": "toys",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "MC"
+  },
+  {
+    "id": "logo_1006",
+    "name": "Forest Hub",
+    "category": "sports",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "FH"
+  },
+  {
+    "id": "logo_1007",
+    "name": "Jewel Home",
+    "category": "home",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "JH"
+  },
+  {
+    "id": "logo_1008",
+    "name": "Cosmic Club",
+    "category": "tech",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_1009",
+    "name": "Fox Books",
+    "category": "home",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "FB"
+  },
+  {
+    "id": "logo_1010",
+    "name": "Forest Cafe",
+    "category": "media",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "FC"
+  },
+  {
+    "id": "logo_1011",
+    "name": "Amber Zone",
+    "category": "outdoor",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AZ"
+  },
+  {
+    "id": "logo_1012",
+    "name": "Meadow Kids",
+    "category": "food",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "MK"
+  },
+  {
+    "id": "logo_1013",
+    "name": "Silver Quest",
+    "category": "fashion",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "SQ"
+  },
+  {
+    "id": "logo_1014",
+    "name": "Kitten Stuff",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "KS"
+  },
+  {
+    "id": "logo_1015",
+    "name": "Kitten Co",
+    "category": "sports",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "KC"
+  },
+  {
+    "id": "logo_1016",
+    "name": "Jade Den",
+    "category": "fashion",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "JD"
+  },
+  {
+    "id": "logo_1017",
+    "name": "Opal Studio",
+    "category": "food",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "OS"
+  },
+  {
+    "id": "logo_1018",
+    "name": "Silver Bits",
+    "category": "media",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_1019",
+    "name": "Bright Square",
+    "category": "tech",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "BS"
+  },
+  {
+    "id": "logo_1020",
+    "name": "Glow Land",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "GL"
+  },
+  {
+    "id": "logo_1021",
+    "name": "Golden Cove",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "GC"
+  },
+  {
+    "id": "logo_1022",
+    "name": "Star Shop",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_1023",
+    "name": "Aqua Bites",
+    "category": "sports",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "AB"
+  },
+  {
+    "id": "logo_1024",
+    "name": "Bright House",
+    "category": "games",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "BH"
+  },
+  {
+    "id": "logo_1025",
+    "name": "Sunny Stuff",
+    "category": "tech",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "SS"
+  },
+  {
+    "id": "logo_1026",
+    "name": "Tulip World",
+    "category": "outdoor",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "TW"
+  },
+  {
+    "id": "logo_1027",
+    "name": "Bright Home",
+    "category": "sports",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "BH"
+  },
+  {
+    "id": "logo_1028",
+    "name": "Ocean Hub",
+    "category": "toys",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "OH"
+  },
+  {
+    "id": "logo_1029",
+    "name": "Crimson Zone",
+    "category": "home",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "CZ"
+  },
+  {
+    "id": "logo_1030",
+    "name": "Swan House",
+    "category": "outdoor",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "SH"
+  },
+  {
+    "id": "logo_1031",
+    "name": "Luna Play",
+    "category": "fashion",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "LP"
+  },
+  {
+    "id": "logo_1032",
+    "name": "Honey Things",
+    "category": "fashion",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "HT"
+  },
+  {
+    "id": "logo_1033",
+    "name": "Daisy Hub",
+    "category": "tech",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "DH"
+  },
+  {
+    "id": "logo_1034",
+    "name": "Cloud Cove",
+    "category": "tech",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "CC"
+  },
+  {
+    "id": "logo_1035",
+    "name": "Pixel Sweets",
+    "category": "sports",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_1036",
+    "name": "Silver Crew",
+    "category": "food",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_1037",
+    "name": "Meadow Fun",
+    "category": "tech",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "MF"
+  },
+  {
+    "id": "logo_1038",
+    "name": "Indigo Games",
+    "category": "tech",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "IG"
+  },
+  {
+    "id": "logo_1039",
+    "name": "Blush Team",
+    "category": "outdoor",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "BT"
+  },
+  {
+    "id": "logo_1040",
+    "name": "Ocean Place",
+    "category": "toys",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "OP"
+  },
+  {
+    "id": "logo_1041",
+    "name": "Bright Lane",
+    "category": "games",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "BL"
+  },
+  {
+    "id": "logo_1042",
+    "name": "Bright Bay",
+    "category": "outdoor",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "BB"
+  },
+  {
+    "id": "logo_1043",
+    "name": "Pixel Shop",
+    "category": "fashion",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_1044",
+    "name": "Scarlet Point",
+    "category": "outdoor",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "SP"
+  },
+  {
+    "id": "logo_1045",
+    "name": "Tulip Shop",
+    "category": "tech",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "TS"
+  },
+  {
+    "id": "logo_1046",
+    "name": "Rainbow Bites",
+    "category": "food",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_1047",
+    "name": "Golden Street",
+    "category": "sports",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "GS"
+  },
+  {
+    "id": "logo_1048",
+    "name": "Star Lane",
+    "category": "games",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "SL"
+  },
+  {
+    "id": "logo_1049",
+    "name": "Jewel Square",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "JS"
+  },
+  {
+    "id": "logo_1050",
+    "name": "Luna Street",
+    "category": "tech",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "LS"
+  },
+  {
+    "id": "logo_1051",
+    "name": "Crystal Park",
+    "category": "tech",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "CP"
+  },
+  {
+    "id": "logo_1052",
+    "name": "Rainbow Games",
+    "category": "edu",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "RG"
+  },
+  {
+    "id": "logo_1053",
+    "name": "Happy Street",
+    "category": "fashion",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "HS"
+  },
+  {
+    "id": "logo_1054",
+    "name": "Pixel Play",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "PP"
+  },
+  {
+    "id": "logo_1055",
+    "name": "Opal Lane",
+    "category": "fashion",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "OL"
+  },
+  {
+    "id": "logo_1056",
+    "name": "Star Bits",
+    "category": "fashion",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_1057",
+    "name": "Jade Avenue",
+    "category": "food",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "JA"
+  },
+  {
+    "id": "logo_1058",
+    "name": "Mint Gear",
+    "category": "games",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "MG"
+  },
+  {
+    "id": "logo_1059",
+    "name": "Silver Things",
+    "category": "games",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_1060",
+    "name": "Magic Goods",
+    "category": "toys",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "MG"
+  },
+  {
+    "id": "logo_1061",
+    "name": "Sunny Bites",
+    "category": "games",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "SB"
+  },
+  {
+    "id": "logo_1062",
+    "name": "River Bites",
+    "category": "edu",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "RB"
+  },
+  {
+    "id": "logo_1063",
+    "name": "Aqua Goods",
+    "category": "media",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "AG"
+  },
+  {
+    "id": "logo_1064",
+    "name": "Glow Place",
+    "category": "outdoor",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "GP"
+  },
+  {
+    "id": "logo_1065",
+    "name": "Meadow Bites",
+    "category": "fashion",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "MB"
+  },
+  {
+    "id": "logo_1066",
+    "name": "Lavender Sweets",
+    "category": "media",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "LS"
+  },
+  {
+    "id": "logo_1067",
+    "name": "Crystal Bay",
+    "category": "food",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "CB"
+  },
+  {
+    "id": "logo_1068",
+    "name": "Azure Studio",
+    "category": "tech",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "AS"
+  },
+  {
+    "id": "logo_1069",
+    "name": "Kitten Nest",
+    "category": "home",
+    "primaryColor": "#AFEEEE",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "KN"
+  },
+  {
+    "id": "logo_1070",
+    "name": "Panda Bag",
+    "category": "sports",
+    "primaryColor": "#F5DEB3",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "PB"
+  },
+  {
+    "id": "logo_1071",
+    "name": "Rainbow Crew",
+    "category": "media",
+    "primaryColor": "#FFDEAD",
+    "secondaryColor": "#FF9AA2",
+    "monogram": "RC"
+  },
+  {
+    "id": "logo_1072",
+    "name": "Star Team",
+    "category": "outdoor",
+    "primaryColor": "#FFE4E1",
+    "secondaryColor": "#FFB7B2",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_1073",
+    "name": "Lily Mart",
+    "category": "sports",
+    "primaryColor": "#FFF0F5",
+    "secondaryColor": "#FFDAC1",
+    "monogram": "LM"
+  },
+  {
+    "id": "logo_1074",
+    "name": "Luna Learn",
+    "category": "home",
+    "primaryColor": "#F0FFF0",
+    "secondaryColor": "#E2F0CB",
+    "monogram": "LL"
+  },
+  {
+    "id": "logo_1075",
+    "name": "Ocean Land",
+    "category": "food",
+    "primaryColor": "#F5F5DC",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "OL"
+  },
+  {
+    "id": "logo_1076",
+    "name": "Berry Quest",
+    "category": "media",
+    "primaryColor": "#E0BBE4",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "BQ"
+  },
+  {
+    "id": "logo_1077",
+    "name": "Jade Nest",
+    "category": "edu",
+    "primaryColor": "#FFDFD3",
+    "secondaryColor": "#D4A5A5",
+    "monogram": "JN"
+  },
+  {
+    "id": "logo_1078",
+    "name": "Mint Kids",
+    "category": "games",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#FFB6C1",
+    "monogram": "MK"
+  },
+  {
+    "id": "logo_1079",
+    "name": "Scarlet Kids",
+    "category": "edu",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#FFC0CB",
+    "monogram": "SK"
+  },
+  {
+    "id": "logo_1080",
+    "name": "Fox Square",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#FFDAB9",
+    "monogram": "FS"
+  },
+  {
+    "id": "logo_1081",
+    "name": "Fox Fun",
+    "category": "home",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#FFE4B5",
+    "monogram": "FF"
+  },
+  {
+    "id": "logo_1082",
+    "name": "Panda Craft",
+    "category": "edu",
+    "primaryColor": "#FF9AA2",
+    "secondaryColor": "#FFFACD",
+    "monogram": "PC"
+  },
+  {
+    "id": "logo_1083",
+    "name": "Violet Crew",
+    "category": "toys",
+    "primaryColor": "#FFB7B2",
+    "secondaryColor": "#E0FFFF",
+    "monogram": "VC"
+  },
+  {
+    "id": "logo_1084",
+    "name": "Pearl Sweets",
+    "category": "home",
+    "primaryColor": "#FFDAC1",
+    "secondaryColor": "#B0E0E6",
+    "monogram": "PS"
+  },
+  {
+    "id": "logo_1085",
+    "name": "Meadow Avenue",
+    "category": "toys",
+    "primaryColor": "#E2F0CB",
+    "secondaryColor": "#ADD8E6",
+    "monogram": "MA"
+  },
+  {
+    "id": "logo_1086",
+    "name": "Scarlet Team",
+    "category": "media",
+    "primaryColor": "#B5EAD7",
+    "secondaryColor": "#E6E6FA",
+    "monogram": "ST"
+  },
+  {
+    "id": "logo_1087",
+    "name": "Bright Co",
+    "category": "media",
+    "primaryColor": "#C7CEEA",
+    "secondaryColor": "#DDA0DD",
+    "monogram": "BC"
+  },
+  {
+    "id": "logo_1088",
+    "name": "Berry Goods",
+    "category": "outdoor",
+    "primaryColor": "#D4A5A5",
+    "secondaryColor": "#F0E68C",
+    "monogram": "BG"
+  },
+  {
+    "id": "logo_1089",
+    "name": "Daisy Team",
+    "category": "outdoor",
+    "primaryColor": "#FFB6C1",
+    "secondaryColor": "#98FB98",
+    "monogram": "DT"
+  },
+  {
+    "id": "logo_1090",
+    "name": "Meadow Shop",
+    "category": "media",
+    "primaryColor": "#FFC0CB",
+    "secondaryColor": "#AFEEEE",
+    "monogram": "MS"
+  },
+  {
+    "id": "logo_1091",
+    "name": "Owl Cove",
+    "category": "outdoor",
+    "primaryColor": "#FFDAB9",
+    "secondaryColor": "#F5DEB3",
+    "monogram": "OC"
+  },
+  {
+    "id": "logo_1092",
+    "name": "Forest Things",
+    "category": "games",
+    "primaryColor": "#FFE4B5",
+    "secondaryColor": "#FFDEAD",
+    "monogram": "FT"
+  },
+  {
+    "id": "logo_1093",
+    "name": "Luna World",
+    "category": "food",
+    "primaryColor": "#FFFACD",
+    "secondaryColor": "#FFE4E1",
+    "monogram": "LW"
+  },
+  {
+    "id": "logo_1094",
+    "name": "Dream Team",
+    "category": "sports",
+    "primaryColor": "#E0FFFF",
+    "secondaryColor": "#FFF0F5",
+    "monogram": "DT"
+  },
+  {
+    "id": "logo_1095",
+    "name": "Lily Team",
+    "category": "tech",
+    "primaryColor": "#B0E0E6",
+    "secondaryColor": "#F0FFF0",
+    "monogram": "LT"
+  },
+  {
+    "id": "logo_1096",
+    "name": "Owl Home",
+    "category": "outdoor",
+    "primaryColor": "#ADD8E6",
+    "secondaryColor": "#F5F5DC",
+    "monogram": "OH"
+  },
+  {
+    "id": "logo_1097",
+    "name": "Sunny Co",
+    "category": "toys",
+    "primaryColor": "#E6E6FA",
+    "secondaryColor": "#E0BBE4",
+    "monogram": "SC"
+  },
+  {
+    "id": "logo_1098",
+    "name": "Star Games",
+    "category": "sports",
+    "primaryColor": "#DDA0DD",
+    "secondaryColor": "#FFDFD3",
+    "monogram": "SG"
+  },
+  {
+    "id": "logo_1099",
+    "name": "Lavender Point",
+    "category": "outdoor",
+    "primaryColor": "#F0E68C",
+    "secondaryColor": "#C7CEEA",
+    "monogram": "LP"
+  },
+  {
+    "id": "logo_1100",
+    "name": "Panda Land",
+    "category": "games",
+    "primaryColor": "#98FB98",
+    "secondaryColor": "#B5EAD7",
+    "monogram": "PL"
+  }
+]

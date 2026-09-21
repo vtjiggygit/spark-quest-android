@@ -1,0 +1,252 @@
+[
+  {
+    "state": "Alabama",
+    "capital": "Montgomery",
+    "id": "cap_01"
+  },
+  {
+    "state": "Alaska",
+    "capital": "Juneau",
+    "id": "cap_02"
+  },
+  {
+    "state": "Arizona",
+    "capital": "Phoenix",
+    "id": "cap_03"
+  },
+  {
+    "state": "Arkansas",
+    "capital": "Little Rock",
+    "id": "cap_04"
+  },
+  {
+    "state": "California",
+    "capital": "Sacramento",
+    "id": "cap_05"
+  },
+  {
+    "state": "Colorado",
+    "capital": "Denver",
+    "id": "cap_06"
+  },
+  {
+    "state": "Connecticut",
+    "capital": "Hartford",
+    "id": "cap_07"
+  },
+  {
+    "state": "Delaware",
+    "capital": "Dover",
+    "id": "cap_08"
+  },
+  {
+    "state": "Florida",
+    "capital": "Tallahassee",
+    "id": "cap_09"
+  },
+  {
+    "state": "Georgia",
+    "capital": "Atlanta",
+    "id": "cap_10"
+  },
+  {
+    "state": "Hawaii",
+    "capital": "Honolulu",
+    "id": "cap_11"
+  },
+  {
+    "state": "Idaho",
+    "capital": "Boise",
+    "id": "cap_12"
+  },
+  {
+    "state": "Illinois",
+    "capital": "Springfield",
+    "id": "cap_13"
+  },
+  {
+    "state": "Indiana",
+    "capital": "Indianapolis",
+    "id": "cap_14"
+  },
+  {
+    "state": "Iowa",
+    "capital": "Des Moines",
+    "id": "cap_15"
+  },
+  {
+    "state": "Kansas",
+    "capital": "Topeka",
+    "id": "cap_16"
+  },
+  {
+    "state": "Kentucky",
+    "capital": "Frankfort",
+    "id": "cap_17"
+  },
+  {
+    "state": "Louisiana",
+    "capital": "Baton Rouge",
+    "id": "cap_18"
+  },
+  {
+    "state": "Maine",
+    "capital": "Augusta",
+    "id": "cap_19"
+  },
+  {
+    "state": "Maryland",
+    "capital": "Annapolis",
+    "id": "cap_20"
+  },
+  {
+    "state": "Massachusetts",
+    "capital": "Boston",
+    "id": "cap_21"
+  },
+  {
+    "state": "Michigan",
+    "capital": "Lansing",
+    "id": "cap_22"
+  },
+  {
+    "state": "Minnesota",
+    "capital": "Saint Paul",
+    "id": "cap_23"
+  },
+  {
+    "state": "Mississippi",
+    "capital": "Jackson",
+    "id": "cap_24"
+  },
+  {
+    "state": "Missouri",
+    "capital": "Jefferson City",
+    "id": "cap_25"
+  },
+  {
+    "state": "Montana",
+    "capital": "Helena",
+    "id": "cap_26"
+  },
+  {
+    "state": "Nebraska",
+    "capital": "Lincoln",
+    "id": "cap_27"
+  },
+  {
+    "state": "Nevada",
+    "capital": "Carson City",
+    "id": "cap_28"
+  },
+  {
+    "state": "New Hampshire",
+    "capital": "Concord",
+    "id": "cap_29"
+  },
+  {
+    "state": "New Jersey",
+    "capital": "Trenton",
+    "id": "cap_30"
+  },
+  {
+    "state": "New Mexico",
+    "capital": "Santa Fe",
+    "id": "cap_31"
+  },
+  {
+    "state": "New York",
+    "capital": "Albany",
+    "id": "cap_32"
+  },
+  {
+    "state": "North Carolina",
+    "capital": "Raleigh",
+    "id": "cap_33"
+  },
+  {
+    "state": "North Dakota",
+    "capital": "Bismarck",
+    "id": "cap_34"
+  },
+  {
+    "state": "Ohio",
+    "capital": "Columbus",
+    "id": "cap_35"
+  },
+  {
+    "state": "Oklahoma",
+    "capital": "Oklahoma City",
+    "id": "cap_36"
+  },
+  {
+    "state": "Oregon",
+    "capital": "Salem",
+    "id": "cap_37"
+  },
+  {
+    "state": "Pennsylvania",
+    "capital": "Harrisburg",
+    "id": "cap_38"
+  },
+  {
+    "state": "Rhode Island",
+    "capital": "Providence",
+    "id": "cap_39"
+  },
+  {
+    "state": "South Carolina",
+    "capital": "Columbia",
+    "id": "cap_40"
+  },
+  {
+    "state": "South Dakota",
+    "capital": "Pierre",
+    "id": "cap_41"
+  },
+  {
+    "state": "Tennessee",
+    "capital": "Nashville",
+    "id": "cap_42"
+  },
+  {
+    "state": "Texas",
+    "capital": "Austin",
+    "id": "cap_43"
+  },
+  {
+    "state": "Utah",
+    "capital": "Salt Lake City",
+    "id": "cap_44"
+  },
+  {
+    "state": "Vermont",
+    "capital": "Montpelier",
+    "id": "cap_45"
+  },
+  {
+    "state": "Virginia",
+    "capital": "Richmond",
+    "id": "cap_46"
+  },
+  {
+    "state": "Washington",
+    "capital": "Olympia",
+    "id": "cap_47"
+  },
+  {
+    "state": "West Virginia",
+    "capital": "Charleston",
+    "id": "cap_48"
+  },
+  {
+    "state": "Wisconsin",
+    "capital": "Madison",
+    "id": "cap_49"
+  },
+  {
+    "state": "Wyoming",
+    "capital": "Cheyenne",
+    "id": "cap_50"
+  }
+]

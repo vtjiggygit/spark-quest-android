@@ -1,0 +1,373 @@
+[
+  {
+    "id": "trav_01",
+    "name": "New York",
+    "country": "USA",
+    "nickname": "The Big Apple",
+    "funFact": "Times Square gets its name from the New York Times newspaper building.",
+    "landmarks": [
+      "Statue of Liberty",
+      "Central Park",
+      "Empire State Building",
+      "Brooklyn Bridge"
+    ],
+    "food": [
+      "Pizza",
+      "Bagels",
+      "Cheesecake"
+    ],
+    "tip": "Walk the High Line for great city views!"
+  },
+  {
+    "id": "trav_02",
+    "name": "Los Angeles",
+    "country": "USA",
+    "nickname": "City of Angels",
+    "funFact": "Hollywood was once a quiet farming town before movies arrived.",
+    "landmarks": [
+      "Hollywood Sign",
+      "Santa Monica Pier",
+      "Griffith Observatory"
+    ],
+    "food": [
+      "Tacos",
+      "Smoothies",
+      "In-N-Out"
+    ],
+    "tip": "Watch a sunset at the beach!"
+  },
+  {
+    "id": "trav_03",
+    "name": "Chicago",
+    "country": "USA",
+    "nickname": "The Windy City",
+    "funFact": "Chicago's nickname is more about politics than wind \u2014 but it is breezy!",
+    "landmarks": [
+      "Millennium Park",
+      "Willis Tower",
+      "Navy Pier"
+    ],
+    "food": [
+      "Deep-dish pizza",
+      "Hot dogs",
+      "Popcorn"
+    ],
+    "tip": "Visit Cloud Gate (the Bean)!"
+  },
+  {
+    "id": "trav_04",
+    "name": "San Francisco",
+    "country": "USA",
+    "nickname": "The Golden City",
+    "funFact": "The Golden Gate Bridge is actually painted international orange.",
+    "landmarks": [
+      "Golden Gate Bridge",
+      "Alcatraz",
+      "Cable Cars",
+      "Fisherman's Wharf"
+    ],
+    "food": [
+      "Sourdough",
+      "Clam chowder",
+      "Fortune cookies"
+    ],
+    "tip": "Ride a cable car up the hills!"
+  },
+  {
+    "id": "trav_05",
+    "name": "Washington",
+    "country": "USA",
+    "nickname": "The Capital",
+    "funFact": "Washington, D.C. was designed by French engineer Pierre L'Enfant.",
+    "landmarks": [
+      "White House",
+      "Lincoln Memorial",
+      "Smithsonian",
+      "Capitol"
+    ],
+    "food": [
+      "Half-smokes",
+      "Museums snacks"
+    ],
+    "tip": "Many Smithsonian museums are free!"
+  },
+  {
+    "id": "trav_06",
+    "name": "Boston",
+    "country": "USA",
+    "nickname": "Beantown",
+    "funFact": "Boston Common is the oldest public park in America (1634).",
+    "landmarks": [
+      "Freedom Trail",
+      "Fenway Park",
+      "Boston Harbor"
+    ],
+    "food": [
+      "Clam chowder",
+      "Lobster rolls",
+      "Cannoli"
+    ],
+    "tip": "Walk the Freedom Trail!"
+  },
+  {
+    "id": "trav_07",
+    "name": "Miami",
+    "country": "USA",
+    "nickname": "Magic City",
+    "funFact": "Miami is the only major US city founded by a woman (Julia Tuttle).",
+    "landmarks": [
+      "South Beach",
+      "Art Dec District",
+      "Everglades nearby"
+    ],
+    "food": [
+      "Cuban sandwiches",
+      "Key lime pie",
+      "Mangoes"
+    ],
+    "tip": "Try pastelitos at a Cuban bakery!"
+  },
+  {
+    "id": "trav_08",
+    "name": "Seattle",
+    "country": "USA",
+    "nickname": "Emerald City",
+    "funFact": "The Space Needle was built for the 1962 World's Fair.",
+    "landmarks": [
+      "Space Needle",
+      "Pike Place Market",
+      "Ferry boats"
+    ],
+    "food": [
+      "Coffee",
+      "Salmon",
+      "Cherries"
+    ],
+    "tip": "Watch fish flying at Pike Place!"
+  },
+  {
+    "id": "trav_09",
+    "name": "Paris",
+    "country": "France",
+    "nickname": "City of Light",
+    "funFact": "There are more than 30 bridges over the Seine River in Paris.",
+    "landmarks": [
+      "Eiffel Tower",
+      "Louvre",
+      "Notre-Dame",
+      "Arc de Triomphe"
+    ],
+    "food": [
+      "Croissants",
+      "Macarons",
+      "Crepes"
+    ],
+    "tip": "Climb the Eiffel Tower for sunset!"
+  },
+  {
+    "id": "trav_10",
+    "name": "London",
+    "country": "UK",
+    "nickname": "The Big Smoke",
+    "funFact": "Big Ben is actually the name of the bell, not the clock tower.",
+    "landmarks": [
+      "Big Ben",
+      "Tower Bridge",
+      "Buckingham Palace",
+      "British Museum"
+    ],
+    "food": [
+      "Fish and chips",
+      "Afternoon tea",
+      "Scones"
+    ],
+    "tip": "Watch the Changing of the Guard!"
+  },
+  {
+    "id": "trav_11",
+    "name": "Rome",
+    "country": "Italy",
+    "nickname": "The Eternal City",
+    "funFact": "Romans threw coins in the Trevi Fountain for good luck \u2014 millions of euros a year!",
+    "landmarks": [
+      "Colosseum",
+      "Trevi Fountain",
+      "Vatican",
+      "Pantheon"
+    ],
+    "food": [
+      "Pasta",
+      "Gelato",
+      "Pizza"
+    ],
+    "tip": "Toss a coin in the Trevi Fountain!"
+  },
+  {
+    "id": "trav_12",
+    "name": "Barcelona",
+    "country": "Spain",
+    "nickname": "Ciutat Comtal",
+    "funFact": "Gaud\u00ed's Sagrada Fam\u00edlia has been under construction for over 140 years.",
+    "landmarks": [
+      "Sagrada Fam\u00edlia",
+      "Park G\u00fcell",
+      "Las Ramblas",
+      "Beach"
+    ],
+    "food": [
+      "Paella",
+      "Tapas",
+      "Churros"
+    ],
+    "tip": "Explore whimsical Park G\u00fcell!"
+  },
+  {
+    "id": "trav_13",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "nickname": "Venice of the North",
+    "funFact": "Amsterdam has more bicycles than people!",
+    "landmarks": [
+      "Canals",
+      "Anne Frank House",
+      "Van Gogh Museum",
+      "Rijksmuseum"
+    ],
+    "food": [
+      "Stroopwafels",
+      "Pancakes",
+      "Cheese"
+    ],
+    "tip": "Rent a bike and ride by the canals!"
+  },
+  {
+    "id": "trav_14",
+    "name": "Berlin",
+    "country": "Germany",
+    "nickname": "Grey City with a Green Heart",
+    "funFact": "Berlin has more bridges than Venice \u2014 over 1,700!",
+    "landmarks": [
+      "Brandenburg Gate",
+      "Berlin Wall remnants",
+      "Museum Island"
+    ],
+    "food": [
+      "Currywurst",
+      "Pretzels",
+      "Doner"
+    ],
+    "tip": "See pieces of the Berlin Wall!"
+  },
+  {
+    "id": "trav_15",
+    "name": "Vienna",
+    "country": "Austria",
+    "nickname": "City of Music",
+    "funFact": "Mozart, Beethoven, and Strauss all lived and worked in Vienna.",
+    "landmarks": [
+      "Sch\u00f6nbrunn Palace",
+      "St. Stephen's Cathedral",
+      "Prater Ferris Wheel"
+    ],
+    "food": [
+      "Schnitzel",
+      "Sachertorte",
+      "Apple strudel"
+    ],
+    "tip": "Try a famous Viennese caf\u00e9!"
+  },
+  {
+    "id": "trav_16",
+    "name": "Prague",
+    "country": "Czech Republic",
+    "nickname": "City of a Hundred Spires",
+    "funFact": "The Prague Astronomical Clock is over 600 years old.",
+    "landmarks": [
+      "Charles Bridge",
+      "Prague Castle",
+      "Old Town Square"
+    ],
+    "food": [
+      "Trdeln\u00edk",
+      "Dumplings",
+      "Hot chocolate"
+    ],
+    "tip": "Walk across Charles Bridge at dawn!"
+  },
+  {
+    "id": "trav_17",
+    "name": "Florence",
+    "country": "Italy",
+    "nickname": "Cradle of the Renaissance",
+    "funFact": "Michelangelo's David statue was carved from a single block of marble.",
+    "landmarks": [
+      "Duomo",
+      "Uffizi Gallery",
+      "Ponte Vecchio",
+      "David"
+    ],
+    "food": [
+      "Gelato",
+      "Pasta",
+      "Florentine steak"
+    ],
+    "tip": "Climb the Duomo for rooftop views!"
+  },
+  {
+    "id": "trav_18",
+    "name": "Venice",
+    "country": "Italy",
+    "nickname": "La Serenissima",
+    "funFact": "Venice has no cars \u2014 people get around by boat and on foot.",
+    "landmarks": [
+      "St. Mark's Square",
+      "Grand Canal",
+      "Rialto Bridge",
+      "Gondolas"
+    ],
+    "food": [
+      "Seafood",
+      "Gelato",
+      "Cicchetti"
+    ],
+    "tip": "Get lost in the winding alleyways!"
+  },
+  {
+    "id": "trav_19",
+    "name": "Dublin",
+    "country": "Ireland",
+    "nickname": "Fair City",
+    "funFact": "Dublin means 'black pool' in Irish (Dubh Linn).",
+    "landmarks": [
+      "Trinity College",
+      "Temple Bar",
+      "St. Patrick's Cathedral",
+      "Ha'penny Bridge"
+    ],
+    "food": [
+      "Irish stew",
+      "Soda bread",
+      "Fish and chips"
+    ],
+    "tip": "See the Book of Kells at Trinity!"
+  },
+  {
+    "id": "trav_20",
+    "name": "Edinburgh",
+    "country": "UK",
+    "nickname": "Auld Reekie",
+    "funFact": "Edinburgh Castle sits on an extinct volcano called Castle Rock.",
+    "landmarks": [
+      "Edinburgh Castle",
+      "Royal Mile",
+      "Arthur's Seat",
+      "Holyrood"
+    ],
+    "food": [
+      "Shortbread",
+      "Haggis (optional!)",
+      "Irn-Bru"
+    ],
+    "tip": "Hike Arthur's Seat for epic views!"
+  }
+]
