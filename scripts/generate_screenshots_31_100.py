@@ -348,8 +348,6 @@ for name,city,nick,prompt,ans,tip in [
     ("80_travel_florence.png","Florence","Cradle of the Renaissance","What country is Florence in?","Italy","💡 Climb the Duomo!"),
     ("81_travel_dublin.png","Dublin","Fair City","What country is Dublin in?","Ireland","💡 See the Book of Kells!"),
     ("82_travel_nyc.png","New York","The Big Apple","What country is New York in?","USA","💡 Walk the High Line!"),
-    ("85_travel_sf.png","San Francisco","The Golden City","Name a landmark in SF!","Golden Gate Bridge","💡 Ride a cable car!"),
-    ("86_travel_boston.png","Boston","Beantown","Name a landmark in Boston!","Freedom Trail","💡 Walk the Freedom Trail!"),
 ]:
     add(name, lambda ci=city,n=nick,p=prompt,a=ans,t=tip: travel_q(ci,n,p,a,t))
 
@@ -359,6 +357,8 @@ add("83_match_mid.png", lambda: match_screen(
     matched={"Texas","Florida"}, selected="Ohio", msg="Match! ✨  Keep going…"
 ))
 add("84_level_map_late.png", lambda: level_map("Level Map · late", 40, done_count=8, unlocked_extra=3, score="⭐ 720 pts"))
+add("85_travel_sf.png", lambda: travel_q("San Francisco","The Golden City","Name a landmark in SF!","Golden Gate Bridge","💡 Ride a cable car!"))
+add("86_travel_boston.png", lambda: travel_q("Boston","Beantown","Name a landmark in Boston!","Freedom Trail","💡 Walk the Freedom Trail!"))
 add("87_logo_gallery_p2.png", lambda: logo_gallery(2, [
     ("UB",SKY),("AM",PINK),("MC",YEL),("IK",LAV),("PL",MINT),("NA",PEACH),("AD",GOLD),("SO",BLUE),("CR",CORAL),
 ]))
